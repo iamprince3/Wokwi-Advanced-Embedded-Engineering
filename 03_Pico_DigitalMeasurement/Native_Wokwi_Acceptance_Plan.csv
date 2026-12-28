@@ -1,0 +1,10 @@
+﻿case,operator_action,expected_target,required_evidence,observed,status
+N-D01,Start with reference switch left,"CLOCK_MEASURED ~1000 Hz ±2%, duty 50 ±3 pct stable gate",Serial+diagram,,NOT_RUN
+N-D02,F 500; D 25; wait 2 gates,"PWM measured ~500 Hz ±2%, duty 25 ±3 pct",Serial and VCD,,NOT_RUN
+N-D03,F 2000; D 75,"PWM measured ~2000 Hz ±3%, duty 75 ±4 pct",Serial and VCD,,NOT_RUN
+N-D04,Reference switch right,"After full gate no complete cycle, level LOW; raw clock separate",Serial + analyzer,,NOT_RUN
+N-D05,D 0; wait 2 gates,"No complete cycle, LOW",Serial,,NOT_RUN
+N-D06,D 100; wait 2 gates,"No complete cycle, HIGH",Serial,,NOT_RUN
+N-D07,F 2001 / D -1,Rejected; current command retained,Serial,,NOT_RUN
+N-D08,POT then rotate duty knob,"Requested changes, measured duty follows stable gate",Serial and VCD,,NOT_RUN
+N-D09,Stop simulation,Original VCD export if supported,VCD,,NOT_RUN

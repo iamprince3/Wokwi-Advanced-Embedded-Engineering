@@ -1,0 +1,28 @@
+ACTUAL WOKWI SUPPLEMENTAL RUN — 28 Dec 2026
+Exact unchanged 7486-character sketch/9445-character diagram read back in native Wokwi and compiled; no public save. Actual virtual HOME button/minimum switches:
+STATE SEEK_X, STATE BACK_X, STATE REL_X, STATE LATCH_X, STATE SEEK_Y, STATE BACK_Y, STATE REL_Y, STATE LATCH_Y, STATE HOMED
+HOME_DONE X0 Y0 RELEASE_HOME_SWITCHES
+POS state=HOMED valid=1 x_steps=0 y_steps=0 x_mm=0.00 y_mm=0.00
+MOVE40 40 (upper valid target allows UI latency; same directional XMAX criterion as MOVE20 20 plan). All limits inactive before command.
+STATE MOVING
+POS state=MOVING valid=1 x_steps=278 y_steps=278 x_mm=11.12 y_mm=11.12
+Actual virtual XMAX right switched while active motion:
+STATE FAULT
+FAULT X_LIMIT
+POS state=FAULT valid=0 x_steps=305 y_steps=305 x_mm=12.20 y_mm=12.20
+Original VCD decoded before cloud reset: 305 positive STEP rising edges each axis, not 1000; inactive EN high after last pulse.
+Release XMAX, press actual virtual RESET:
+STATE UNHOMED
+RESET_OK REQUIRE_HOME
+Official Wokwi Ctrl-click sticky E-stop held red button:
+STATE FAULT
+FAULT E_STOP_OR_CONFLICT
+Physical virtual RESET pressed while sticky E-stop held:
+RESET_REJECTED
+POS state=FAULT valid=0 x_steps=305 y_steps=305 x_mm=12.20 y_mm=12.20
+Release held E-stop then virtual RESET:
+STATE UNHOMED
+RESET_OK REQUIRE_HOME
+VCD decoded GP12/D5 active-low held 4.333334664s. XMAX and RESET not independently instrumented on analyzer; actual UI and serial confirm actions. Native stop verified; separate original VCD downloaded, checksum and metrics examined while file existed. Cloud executor disconnected before durable copy. After one permitted recovery attempt actual VCD path absent. This supplement includes genuine observed serial excerpts and VCD metrics recorded before reset, NOT new original waveform bytes. Earlier v3 with genuine original VCD remains intact. 
+Cumulative 11/11 native plan cases (previous 9 + supplemental 2); no physical motion or safety certification claim.
+Wokwi sticky pushbutton function reference: https://docs.wokwi.com/parts/wokwi-pushbutton

@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "author": "Project contributors",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mcu",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "left": -160,
+      "top": -115,
+      "attrs": {
+        "text": "MODBUS RTU | 1 MCU, 2 hardware UARTs"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "sensor",
+      "left": -140,
+      "top": -30,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "label",
+      "left": -140,
+      "top": -57,
+      "attrs": {
+        "text": "Reg 0 analog input"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "act",
+      "left": 350,
+      "top": 20,
+      "attrs": {
+        "color": "blue",
+        "label": "REG 1"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_act",
+      "left": 340,
+      "top": 70,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pass",
+      "left": 430,
+      "top": 20,
+      "attrs": {
+        "color": "green",
+        "label": "TEST OK"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pass",
+      "left": 420,
+      "top": 70,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "fail",
+      "left": 510,
+      "top": 20,
+      "attrs": {
+        "color": "red",
+        "label": "UNEXPECTED"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_fail",
+      "left": 500,
+      "top": 70,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "fixture",
+      "left": -150,
+      "top": 130,
+      "attrs": {
+        "text": "UART1 TX18 \u2192 UART2 RX17\nUART2 TX16 \u2192 UART1 RX19\n9600 baud / 8N2 / TTL only"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "sensor:SIG",
+      "mcu:A0",
+      "orange",
+      []
+    ],
+    [
+      "sensor:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sensor:VCC",
+      "mcu:5V.1",
+      "red",
+      []
+    ],
+    [
+      "mcu:18",
+      "mcu:17",
+      "orange",
+      [
+        "v-35",
+        "h30",
+        "v35"
+      ]
+    ],
+    [
+      "mcu:16",
+      "mcu:19",
+      "blue",
+      [
+        "v-60",
+        "h-40",
+        "v60"
+      ]
+    ],
+    [
+      "mcu:22",
+      "r_act:1",
+      "blue",
+      []
+    ],
+    [
+      "r_act:2",
+      "act:A",
+      "blue",
+      []
+    ],
+    [
+      "act:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:23",
+      "r_pass:1",
+      "green",
+      []
+    ],
+    [
+      "r_pass:2",
+      "pass:A",
+      "green",
+      []
+    ],
+    [
+      "pass:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:24",
+      "r_fail:1",
+      "red",
+      []
+    ],
+    [
+      "r_fail:2",
+      "fail:A",
+      "red",
+      []
+    ],
+    [
+      "fail:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "previous_review_sha256": "965e2c8f925f328abbed7c671dc95c56c7b4a7f737bb8642ebfd332c714a134a",
+  "supplements": [
+    {
+      "project": "03_Pico_DigitalMeasurement",
+      "original_supplement_archive_sha256": "a4d6b565c37ce03e0ffc77a68511608d3cc1610f04e894b536391713a68c3a49",
+      "files": [
+        {
+          "name": "Observed_Native_Runtime_Excerpts.txt",
+          "original_sha256": "326cb51519a900399213a0e201d8acf69efd2fe188ddee8d5ba7b55c8b33b8b1",
+          "curated_sha256": "326cb51519a900399213a0e201d8acf69efd2fe188ddee8d5ba7b55c8b33b8b1"
+        },
+        {
+          "name": "Supplemental_Case_Results.csv",
+          "original_sha256": "f48b9d909c5114542e74775aad88f328f58a8459a210ac8c598c49b2b4159b0a",
+          "curated_sha256": "f48b9d909c5114542e74775aad88f328f58a8459a210ac8c598c49b2b4159b0a"
+        },
+        {
+          "name": "Supplemental_Native_QA.json",
+          "original_sha256": "6596eaa48d586b3b8f3fd431bcbcd22e297f35c52dc243dfb4b6d0f0c8b687b4",
+          "curated_sha256": "d48c008214fb16df36463e01c87f23d21f36ecf1b0ad9593b7babc3decaca5f6"
+        }
+      ],
+      "browser_session_id_removed_from_QA_only": true,
+      "new_waveform_bytes_included": false
+    },
+    {
+      "project": "08_Pico_TwoAxisPosition",
+      "original_supplement_archive_sha256": "84c0687c866a41b810fd2a4ee02dceae99e57e99be9b29bb8af2bd59a1375979",
+      "files": [
+        {
+          "name": "Observed_Native_Runtime_Excerpts.txt",
+          "original_sha256": "518b107a6b63274a40487c319f91da5ef052ed130242cba27c4141a80f89a9a2",
+          "curated_sha256": "518b107a6b63274a40487c319f91da5ef052ed130242cba27c4141a80f89a9a2"
+        },
+        {
+          "name": "Supplemental_Case_Results.csv",
+          "original_sha256": "978aa7b061b3ae6241908ab91807763713712e1c61717aa2b5b14cd5c075bdfb",
+          "curated_sha256": "978aa7b061b3ae6241908ab91807763713712e1c61717aa2b5b14cd5c075bdfb"
+        },
+        {
+          "name": "Supplemental_Native_QA.json",
+          "original_sha256": "0c84592acfea2104feb3d554189536c02f03bf9286b86889facb4457c266b334",
+          "curated_sha256": "fc1aab2d1c47526351b8b1db25576c99ef9f897e5508f1a727fbf8f496617b50"
+        }
+      ],
+      "browser_session_id_removed_from_QA_only": true,
+      "new_waveform_bytes_included": false
+    }
+  ],
+  "restored_project_documentation": [
+    {
+      "project": "02_Mega_MotorSpeed",
+      "original_source_archive_sha256": "27fd7706f3c3692f7c89df0b3ed59723aa36528acce1cfa7d980f4eefb6189b1",
+      "original_project_readme_sha256": "3d14d8640eaf4c2539e5fa00048d8db323c9f4994c2746508317a030f0a55b0c",
+      "curated_project_readme_sha256": "fc8490a789c701a9d9cb96aaaa2bbd9242ea659a6c420be7c941b35334e21111",
+      "host_scope_note_preserved": true
+    },
+    {
+      "project": "03_Pico_DigitalMeasurement",
+      "original_source_archive_sha256": "df05166e2ef0318d9adbfb9dbbed0f593f1865d36959e677b37969ad32221dc5",
+      "original_project_readme_sha256": "d9563a3989520b72db0ece01ae68fc1cc66627f3225443bf2970361b170bee73",
+      "curated_project_readme_sha256": "d23dcc36869fa69435ef88d863b0c5daa8e35b91f753cdbe04a4a9c504324651",
+      "host_scope_note_preserved": true
+    },
+    {
+      "project": "08_Pico_TwoAxisPosition",
+      "original_source_archive_sha256": "f8e041152450455baa97be50ba2c032a1a7ee9b7da437ca6766e01b719ab6c18",
+      "original_project_readme_sha256": "53a97a50a8eab8b38b20c9810d73ddbd7444903c270c7814310ec7da9f6f318b",
+      "curated_project_readme_sha256": "34c5244b736bb5dcb1a8d9fa283f4e4f5b0023d58c1e85fdb5fb0cf1f418f880",
+      "host_scope_note_preserved": true
+    }
+  ],
+  "firmware_changed": false,
+  "diagram_changed": false,
+  "earlier_archived_vcd_files_preserved_exact": true,
+  "new_retest_vcd_bytes_included": false
+}

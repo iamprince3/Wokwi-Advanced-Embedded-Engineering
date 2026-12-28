@@ -1,0 +1,17 @@
+{
+  "numerical_rows_verified": 8,
+  "modes_observed": [
+    "LAG60",
+    "LEAD60",
+    "REVERSE",
+    "UNITY"
+  ],
+  "current_min": 0.0,
+  "current_max": 5.005,
+  "last_import_Wh": 0.0,
+  "last_export_Wh": 0.0,
+  "native_selftest_messages": [
+    "SELFTEST 35/35"
+  ],
+  "scope": "Independent arithmetic check of recorded synthetic firmware rows only, not real metrology"
+}

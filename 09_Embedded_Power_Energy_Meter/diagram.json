@@ -1,0 +1,29 @@
+{
+  "version":1,
+  "author":"Project contributors",
+  "editor":"wokwi",
+  "parts":[
+    {"type":"wokwi-arduino-mega","id":"mega","top":110,"left":0,"attrs":{}},
+    {"type":"wokwi-lcd2004","id":"lcd","top":-90,"left":0,"attrs":{"background":"blue","color":"white"}},
+    {"type":"wokwi-potentiometer","id":"load","top":130,"left":-154,"attrs":{"value":"512"}},
+    {"type":"wokwi-pushbutton","id":"mode","top":270,"left":-155,"attrs":{"color":"blue","label":"MODE"}},
+    {"type":"wokwi-pushbutton","id":"reset","top":340,"left":-155,"attrs":{"color":"red","label":"ZERO Wh"}},
+    {"type":"wokwi-led","id":"import","top":-28,"left":335,"attrs":{"color":"green","label":"IMPORT"}},
+    {"type":"wokwi-led","id":"export","top":72,"left":335,"attrs":{"color":"red","label":"EXPORT"}},
+    {"type":"wokwi-resistor","id":"rim","top":18,"left":339,"rotate":90,"attrs":{"value":"330"}},
+    {"type":"wokwi-resistor","id":"rex","top":118,"left":339,"rotate":90,"attrs":{"value":"330"}}
+  ],
+  "connections":[
+    ["mega:5V","lcd:VDD","red",[]],["mega:GND.1","lcd:VSS","black",[]],
+    ["mega:GND.1","lcd:RW","black",[]],["mega:5V","lcd:A","red",[]],["mega:GND.1","lcd:K","black",[]],
+    ["mega:22","lcd:RS","green",[]],["mega:23","lcd:E","orange",[]],
+    ["mega:24","lcd:D4","blue",[]],["mega:25","lcd:D5","purple",[]],
+    ["mega:26","lcd:D6","blue",[]],["mega:27","lcd:D7","purple",[]],
+    ["mega:5V","load:VCC","red",[]],["mega:GND.2","load:GND","black",[]],["mega:A0","load:SIG","green",[]],
+    ["mega:2","mode:1.l","blue",[]],["mega:GND.2","mode:2.l","black",[]],
+    ["mega:3","reset:1.l","gold",[]],["mega:GND.2","reset:2.l","black",[]],
+    ["mega:6","rim:1","green",[]],["rim:2","import:A","green",[]],["import:C","mega:GND.3","black",[]],
+    ["mega:7","rex:1","red",[]],["rex:2","export:A","red",[]],["export:C","mega:GND.3","black",[]]
+  ],
+  "serialMonitor":{"display":"always","newline":"lf"}
+}

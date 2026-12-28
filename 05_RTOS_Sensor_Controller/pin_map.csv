@@ -1,0 +1,11 @@
+Device,ESP32 pin,Mode,Purpose
+Potentiometer SIG,GPIO34,ADC1 12-bit,100ms sampled analog input
+Potentiometer VCC,3V3,Supply,Virtual 3.3V
+Potentiometer GND,GND.1,Reference,Common ground
+MARK button contact 1,GPIO27,INPUT_PULLUP,20ms poll 40ms debounce
+MARK button contact 2,GND.1,Reference,Active-low press
+Red HIGH LED,GPIO25 via 220 ohm,OUTPUT,High analog alarm
+Blue MARK LED,GPIO26 via 220 ohm,OUTPUT,Acknowledged marker toggle only
+Yellow STALE LED,GPIO23 via 220 ohm,OUTPUT,Stale input or initialization fault
+LED cathodes,GND.2,Reference,Common ground
+Serial TX/RX,UART0,115200 baud,Local telemetry

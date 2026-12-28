@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "author": "Project contributors",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": 125,
+      "left": 150,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -25,
+      "left": 25,
+      "attrs": {
+        "text": "03 | DIGITAL FREQUENCY AND DUTY MEASUREMENT"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "scope",
+      "top": 0,
+      "left": 25,
+      "attrs": {
+        "text": "Independent 1 kHz clock + RP2040 PWM loopback"
+      }
+    },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clock",
+      "top": 95,
+      "left": 0,
+      "attrs": {
+        "frequency": "1k"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "clockt",
+      "top": 67,
+      "left": 0,
+      "attrs": {
+        "text": "CLOCK 1 kHz"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "isolate",
+      "top": 210,
+      "left": 0,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "switcht",
+      "top": 178,
+      "left": -5,
+      "attrs": {
+        "text": "LEFT clock / RIGHT low"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "duty",
+      "top": 105,
+      "left": 330,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "dutyt",
+      "top": 72,
+      "left": 318,
+      "attrs": {
+        "text": "PWM DUTY"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 285,
+      "left": 420,
+      "attrs": {
+        "filename": "digital_measurement"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lat",
+      "top": 258,
+      "left": 410,
+      "attrs": {
+        "text": "LOGIC ANALYZER"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pulseLedr",
+      "top": 185,
+      "left": 315,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pulseLed",
+      "top": 185,
+      "left": 385,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pulseLedtxt",
+      "top": 157,
+      "left": 315,
+      "attrs": {
+        "text": "PWM MONITOR"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "clock:CLK",
+      "isolate:1",
+      "purple",
+      []
+    ],
+    [
+      "isolate:2",
+      "pico:GP2",
+      "purple",
+      []
+    ],
+    [
+      "isolate:3",
+      "pico:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pico:GP4",
+      "pico:GP3",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP26",
+      "duty:SIG",
+      "blue",
+      []
+    ],
+    [
+      "pico:3V3",
+      "duty:VCC",
+      "red",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "duty:GND",
+      "black",
+      []
+    ],
+    [
+      "logic:GND",
+      "pico:GND.2",
+      "black",
+      []
+    ],
+    [
+      "clock:CLK",
+      "logic:D0",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP2",
+      "logic:D1",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP4",
+      "logic:D2",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP3",
+      "logic:D3",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP5",
+      "logic:D4",
+      "blue",
+      []
+    ],
+    [
+      "pico:GP4",
+      "pulseLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "pulseLedr:2",
+      "pulseLed:A",
+      "blue",
+      []
+    ],
+    [
+      "pulseLed:C",
+      "pico:GND.3",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

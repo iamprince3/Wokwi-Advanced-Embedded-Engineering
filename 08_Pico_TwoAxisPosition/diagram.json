@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "author": "Project contributors",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": 210,
+      "left": 45,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -38,
+      "left": 15,
+      "attrs": {
+        "text": "08 | PRECISION XY POSITION CONTROLLER"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "scope",
+      "top": -12,
+      "left": 15,
+      "attrs": {
+        "text": "Virtual A4988 drivers; manually operated limits; open-loop commanded position"
+      }
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvX",
+      "top": 105,
+      "left": 340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drvY",
+      "top": 370,
+      "left": 340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "motorX",
+      "top": 105,
+      "left": 525,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "motorY",
+      "top": 370,
+      "left": 525,
+      "attrs": {
+        "size": "17",
+        "display": "steps",
+        "arrow": "blue"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "xt",
+      "top": 70,
+      "left": 475,
+      "attrs": {
+        "text": "X AXIS FULL STEP"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "yt",
+      "top": 335,
+      "left": 475,
+      "attrs": {
+        "text": "Y AXIS FULL STEP"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 215,
+      "left": 700,
+      "attrs": {
+        "filename": "xy_step_dir"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lrt",
+      "top": 186,
+      "left": 690,
+      "attrs": {
+        "text": "STEP / DIR EVIDENCE"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "xmin",
+      "top": 25,
+      "left": 5,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "xmintxt",
+      "top": 1,
+      "left": -5,
+      "attrs": {
+        "text": "X MIN (right=active)"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "xmax",
+      "top": 25,
+      "left": 175,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "xmaxtxt",
+      "top": 1,
+      "left": 165,
+      "attrs": {
+        "text": "X MAX"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "ymin",
+      "top": 115,
+      "left": 5,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ymintxt",
+      "top": 91,
+      "left": -5,
+      "attrs": {
+        "text": "Y MIN (right=active)"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "ymax",
+      "top": 115,
+      "left": 175,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "ymaxtxt",
+      "top": 91,
+      "left": 165,
+      "attrs": {
+        "text": "Y MAX"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "home",
+      "top": 430,
+      "left": 0,
+      "attrs": {
+        "color": "green",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "hometxt",
+      "top": 406,
+      "left": -4,
+      "attrs": {
+        "text": "HOME"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "estop",
+      "top": 430,
+      "left": 105,
+      "attrs": {
+        "color": "red",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "estoptxt",
+      "top": 406,
+      "left": 101,
+      "attrs": {
+        "text": "E-STOP"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "reset",
+      "top": 430,
+      "left": 205,
+      "attrs": {
+        "color": "blue",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "resettxt",
+      "top": 406,
+      "left": 201,
+      "attrs": {
+        "text": "RESET"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "runLedr",
+      "top": 535,
+      "left": 10,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "runLed",
+      "top": 535,
+      "left": 80,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "runLedtxt",
+      "top": 507,
+      "left": 10,
+      "attrs": {
+        "text": "MOVING/HOMING"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "faultLedr",
+      "top": 535,
+      "left": 190,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "faultLed",
+      "top": 535,
+      "left": 260,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "faultLedtxt",
+      "top": 507,
+      "left": 190,
+      "attrs": {
+        "text": "FAULT"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pico:GP2",
+      "drvX:STEP",
+      "green",
+      []
+    ],
+    [
+      "pico:GP3",
+      "drvX:DIR",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP6",
+      "drvX:ENABLE",
+      "purple",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvX:VDD",
+      "red",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvX:RESET",
+      "red",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvX:SLEEP",
+      "red",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvX:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvX:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvX:MS1",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvX:MS2",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvX:MS3",
+      "black",
+      []
+    ],
+    [
+      "drvX:1B",
+      "motorX:B-",
+      "black",
+      []
+    ],
+    [
+      "drvX:1A",
+      "motorX:B+",
+      "green",
+      []
+    ],
+    [
+      "drvX:2A",
+      "motorX:A+",
+      "blue",
+      []
+    ],
+    [
+      "drvX:2B",
+      "motorX:A-",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP4",
+      "drvY:STEP",
+      "green",
+      []
+    ],
+    [
+      "pico:GP5",
+      "drvY:DIR",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP6",
+      "drvY:ENABLE",
+      "purple",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvY:VDD",
+      "red",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvY:RESET",
+      "red",
+      []
+    ],
+    [
+      "pico:3V3",
+      "drvY:SLEEP",
+      "red",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvY:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvY:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvY:MS1",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvY:MS2",
+      "black",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "drvY:MS3",
+      "black",
+      []
+    ],
+    [
+      "drvY:1B",
+      "motorY:B-",
+      "black",
+      []
+    ],
+    [
+      "drvY:1A",
+      "motorY:B+",
+      "green",
+      []
+    ],
+    [
+      "drvY:2A",
+      "motorY:A+",
+      "blue",
+      []
+    ],
+    [
+      "drvY:2B",
+      "motorY:A-",
+      "orange",
+      []
+    ],
+    [
+      "pico:GP8",
+      "xmin:2",
+      "orange",
+      []
+    ],
+    [
+      "xmin:3",
+      "pico:GND.4",
+      "black",
+      []
+    ],
+    [
+      "pico:GP9",
+      "xmax:2",
+      "orange",
+      []
+    ],
+    [
+      "xmax:3",
+      "pico:GND.4",
+      "black",
+      []
+    ],
+    [
+      "pico:GP10",
+      "ymin:2",
+      "orange",
+      []
+    ],
+    [
+      "ymin:3",
+      "pico:GND.4",
+      "black",
+      []
+    ],
+    [
+      "pico:GP11",
+      "ymax:2",
+      "orange",
+      []
+    ],
+    [
+      "ymax:3",
+      "pico:GND.4",
+      "black",
+      []
+    ],
+    [
+      "pico:GP13",
+      "home:1.l",
+      "orange",
+      []
+    ],
+    [
+      "home:2.l",
+      "pico:GND.5",
+      "black",
+      []
+    ],
+    [
+      "pico:GP12",
+      "estop:1.l",
+      "orange",
+      []
+    ],
+    [
+      "estop:2.l",
+      "pico:GND.5",
+      "black",
+      []
+    ],
+    [
+      "pico:GP14",
+      "reset:1.l",
+      "orange",
+      []
+    ],
+    [
+      "reset:2.l",
+      "pico:GND.5",
+      "black",
+      []
+    ],
+    [
+      "pico:GP15",
+      "runLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "runLedr:2",
+      "runLed:A",
+      "blue",
+      []
+    ],
+    [
+      "runLed:C",
+      "pico:GND.6",
+      "black",
+      []
+    ],
+    [
+      "pico:GP16",
+      "faultLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "faultLedr:2",
+      "faultLed:A",
+      "blue",
+      []
+    ],
+    [
+      "faultLed:C",
+      "pico:GND.6",
+      "black",
+      []
+    ],
+    [
+      "pico:GP2",
+      "logic:D0",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP3",
+      "logic:D1",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP4",
+      "logic:D2",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP5",
+      "logic:D3",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP6",
+      "logic:D4",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP12",
+      "logic:D5",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP8",
+      "logic:D6",
+      "purple",
+      []
+    ],
+    [
+      "pico:GP10",
+      "logic:D7",
+      "purple",
+      []
+    ],
+    [
+      "pico:GND.8",
+      "logic:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

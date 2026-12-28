@@ -1,0 +1,21 @@
+{
+  "original_vcd_observed_size": 1216298,
+  "original_vcd_observed_sha256": "c1594aed6d6f1aca7d8f38d07abf209d96bc7fe90477beb9047bb92f47525c36",
+  "observed_elapsed_s": 10.2000022,
+  "observed_scalar_records_including_initial": 81543,
+  "observed_D2_D3_identical_records": 20359,
+  "observed_D2_D3_identical_values_and_timestamps": true,
+  "observed_stable_rounded_cycles": {
+    "period_1000us_duty_50pct": 3845,
+    "period_1000us_duty_25pct": 2933,
+    "period_1000us_duty_75pct": 3399
+  },
+  "source_archive_v3_sha256": "df05166e2ef0318d9adbfb9dbbed0f593f1865d36959e677b37969ad32221dc5",
+  "source_sketch_sha256": "805b3bf952debb065a2d1123e55015d24a081e7369cc3a2c4bb3e05bd70179de",
+  "source_diagram_sha256": "a963a4981eed82c655e7e08df7e16627bd58baecb09a9bb8c6117fa82b8c0293",
+  "cumulative_plan_pass": 9,
+  "cumulative_plan_total": 9,
+  "firmware_changed": false,
+  "supplemental_original_vcd_archive_status": "MISSING_AFTER_CLOUD_RESET; no original new VCD included. Observed file bytes decoded and hashed before reset. Earlier v3 archival VCD is preserved.",
+  "scope": "Actual virtual Wokwi circuitry, not physical validation."
+}

@@ -1,0 +1,48 @@
+{
+  "original_file": "Measurement_Frequency_Retest_Wokwi.vcd",
+  "time_unit": "ns",
+  "end_s": 13.43333664,
+  "scalar_records_including_initial_values": 109595,
+  "counts_by_channel": {
+    "D0": 26869,
+    "D1": 26867,
+    "D2": 27916,
+    "D3": 27916,
+    "D4": 27,
+    "D5": 0,
+    "D6": 0,
+    "D7": 0
+  },
+  "pwm_loopback": {
+    "D2_records": 27916,
+    "D3_records": 27916,
+    "identical_levels_and_timestamps": true
+  },
+  "rise_to_rise_period_histograms_rounded_us": {
+    "D0": {
+      "1000": 13432
+    },
+    "D1": {
+      "1000": 13432
+    },
+    "D2": {
+      "21071": 1,
+      "1000": 2413,
+      "4480": 1,
+      "2000": 3479,
+      "3320": 1,
+      "1848": 1,
+      "500": 8061
+    },
+    "D3": {
+      "21071": 1,
+      "1000": 2413,
+      "4480": 1,
+      "2000": 3479,
+      "3320": 1,
+      "1848": 1,
+      "500": 8061
+    }
+  },
+  "scope": "Computed only from the exact native Wokwi VCD, digital simulations; no physical timing or certified safety performance claim."
+}

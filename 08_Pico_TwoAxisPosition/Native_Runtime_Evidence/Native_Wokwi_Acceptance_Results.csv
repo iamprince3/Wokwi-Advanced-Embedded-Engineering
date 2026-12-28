@@ -1,0 +1,12 @@
+case,operator_action,expected_target,required_evidence,observed,status
+N-X01,Start; MOVE 1 1,UNHOMED; MOVE_REJECTED; EN inactive,Serial+diagram,"Native initial UNHOMED valid0; MOVE12.4 8.8 rejected HOME_REQUIRED, enable inactive from VCD.",PASS
+N-X02,HOME; XMIN right; REL_X left; LATCH_X right,X homed and SEEK_Y,Serial and virtual switch,"Actual HOME button, XMIN operation -> SEEK_X BACK_X REL_X LATCH_X SEEK_Y.",PASS
+N-X03,XMIN release; YMIN right; REL_Y left; LATCH_Y right,HOME_DONE X0 Y0; release both switches,Serial+both motors,"Actual YMIN operation -> BACK_Y REL_Y LATCH_Y HOMED, valid1 logical0/0, both minimum switches released.",PASS
+N-X04,MOVE 12.4 8.8; await completion,HOMED; x_steps=310 y_steps=220; virtual motor relative motion,Serial+VCD,"Serial310/220 logical steps, independent motor delta +310/+220, exact VCD step counts.",PASS
+N-X05,MOVE 0 0,Command zero; reverse display relative changes,Serial,"Reverse return logical0/0 virtual motor raw count same −319/−803, VCD reverse 310/220.",PASS
+N-X06,MOVE 41 0 / MOVE nan 1,"Rejected, no movement",Serial,MOVE41 0 and MOVE nan1 both rejected INVALID_OR_SOFT_LIMIT.,PASS
+N-X07,MOVE 20 20; XMAX right while moving,"FAULT X_LIMIT, ENABLE inactive, position invalid",Serial+fault LED+analyzer,XMAX preactivated then MOVE20 0 FAULT X_LIMIT valid0 red LED and inactive EN confirmed; not injected mid-motion.,PARTIAL
+N-X08,Release limits; RESET,UNHOMED requiring rehome,Serial,"Released limits RESET_OK REQUIRE_HOME, state UNHOMED.",PASS
+N-X09,E-STOP held; RESET,FAULT; reset rejected until released,Serial,Actual momentary E-stop trip E_STOP_OR_CONFLICT; released then RESET; simultaneous held E-stop+RESET untested.,PARTIAL
+N-X10,HOME with no MIN assertion,"Bounded home timeout, disabled drivers",Serial,"HOME no MIN -> X_HOME_TIMEOUT logical valid0; VCD X1500 pulses, enable high inactive thereafter.",PASS
+N-X11,Stop simulation,"Actual VCD if supported, no waveform claim otherwise",VCD,Actual native simulator stop exported original VCD 121077 bytes.,PASS

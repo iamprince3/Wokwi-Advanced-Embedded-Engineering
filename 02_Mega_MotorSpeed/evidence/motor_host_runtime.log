@@ -1,0 +1,15 @@
+PASS M01 initial STOP PWM zero
+  base model=1200 measured=1200 duty=102
+PASS M02 1200rpm closed-loop host tach convergence
+  load model=1203.53 measured=1200 duty=124
+PASS M03 50% virtual load disturbance recovery
+  saturation model=1950 measured=1948.05 duty=255 integral=216.584
+PASS M04 infeasible setpoint saturated and integral bounded
+PASS M05 STOP override
+PASS M06 fresh start
+PASS M07 simulated tach loss latches fault
+PASS M08 reset blocked while loss active
+PASS M09 reset stays stopped
+PASS M10 invalid setpoint rejected
+PASS M11 unsigned tach timestamp wrap
+HOST_SHIM_GROUPS 11/11

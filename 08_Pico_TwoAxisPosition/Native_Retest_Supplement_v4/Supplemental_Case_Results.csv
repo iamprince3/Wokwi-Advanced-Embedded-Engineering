@@ -1,0 +1,3 @@
+case,prior_status,supplement_status,observed
+N-X07,PARTIAL,PASS,MOVE40 40 from homed zero; live moving steps278/278; XMAX right while moving; stopped at305/305 valid0 FAULT X_LIMIT; VCD decoded305 actual STEP per axis and EN high inactive.
+N-X09,PARTIAL,PASS,Official Wokwi sticky Ctrl-click held E-stop; actual reset while held gave RESET_REJECTED; release+RESET_OK REQUIRE_HOME. VCD decoded GP12 active-low held4.333334664s.

@@ -1,0 +1,24 @@
+NATIVE WOKWI RUN EVIDENCE (28 Dec 2026)
+Exact source/diagram editor readback 4454/3546 chars. Native Pico compile succeeded and visible real virtual clock, GPIO PWM loopback and analyzer.
+PICO_MEAS_READY Actual virtual edge timing; clock 1k; GP4->GP3 PWM loopback
+CLOCK_MEASURED cycles=1000 rises=1000 frequency_hz=1000.000 duty_pct=50.00 period_us=1000.000
+PWM_MEASURED cycles=1000 rises=1000 frequency_hz=1000.000 duty_pct=50.00 period_us=1000.000
+F 500, D25 after complete gate:
+PWM_MEASURED cycles=500 rises=500 frequency_hz=500.000 duty_pct=25.00 period_us=2000.000
+F 2000, D75 after complete gate:
+PWM_MEASURED cycles=2001 rises=2001 frequency_hz=2000.000 duty_pct=75.00 period_us=500.000
+Switch right (physical virtual switch) isolation:
+CLOCK_MEASURED cycles=0 rises=0 NO_COMPLETE_CYCLE_LEVEL=LOW
+PWM_MEASURED cycles=2000 rises=2000 frequency_hz=1999.998 duty_pct=75.00 period_us=500.000
+D 0, after full gate:
+PWM_MEASURED cycles=0 rises=0 NO_COMPLETE_CYCLE_LEVEL=LOW
+D 100, after full gate:
+PWM_MEASURED cycles=0 rises=0 NO_COMPLETE_CYCLE_LEVEL=HIGH
+Switch left, after full gate:
+CLOCK_MEASURED cycles=1000 rises=1000 frequency_hz=1000.001 duty_pct=50.00 period_us=999.999
+Invalid F 2001 and D -1: both rejected, help range printed twice; command remained 2000/100.
+CMD F 100..2000|D 0..100|POT|STATUS
+POT_MODE (ADC knob initial 512)
+PWM_MEASURED cycles=2001 rises=2001 frequency_hz=2000.000 duty_pct=50.00 period_us=500.000
+POT method restored midpoint; knob rotation was not separately tested. Mixed transition gates were explicitly seen before stable full gates; example at F500 previous gate923.245Hz and at D25 mixed gate36.15%; do not report transition gate as accuracy. 
+Separate retest capture (verified same retained source, stopped and original VCD downloaded) includes 1000/50, 500/25 and 2000/75 steady regions, not first-run static/isolation inputs. Exact waveform evidence, no physical instrument accuracy. native stop verified. Actual screenshot emitted but direct file export unavailable; no video.

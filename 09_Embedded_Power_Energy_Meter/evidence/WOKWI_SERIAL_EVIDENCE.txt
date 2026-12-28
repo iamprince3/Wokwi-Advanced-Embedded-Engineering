@@ -1,0 +1,15 @@
+Selected verbatim rows from actual Wokwi Mega 2560 serial monitor.; native Arduino LiquidCrystal library installed; actual build success; simulation stopped.
+POWER METER READY — synthetic 230V/50Hz fixture; no mains
+METER mode=UNITY source=pot set_A=5.005 Vrms=230.000 Irms=5.005 W=1151.124 VA=1151.124 PF=1.0000 import_Wh=0.17906 export_Wh=0.00000 synthetic_s=0.560 windows=7 late_windows=0
+FIXTURE 5A
+METER mode=UNITY source=fixture set_A=5.000 Vrms=230.000 Irms=5.000 W=1150.000 VA=1150.000 PF=1.0000 import_Wh=1.79054 export_Wh=0.00000 synthetic_s=5.600 windows=70 late_windows=0
+METER mode=LAG60 source=fixture set_A=5.000 Vrms=230.000 Irms=5.000 W=575.000 VA=1150.000 PF=0.5000 import_Wh=2.96609 export_Wh=0.00000 synthetic_s=9.520 windows=119 late_windows=0
+METER mode=LEAD60 source=fixture set_A=5.000 Vrms=230.000 Irms=5.000 W=575.000 VA=1150.000 PF=0.5000 import_Wh=4.48665 export_Wh=0.00000 synthetic_s=19.040 windows=238 late_windows=0
+METER mode=REVERSE source=fixture set_A=5.000 Vrms=230.000 Irms=5.000 W=-1150.000 VA=1150.000 PF=-1.0000 import_Wh=4.48665 export_Wh=0.17889 synthetic_s=19.600 windows=245 late_windows=0
+METER mode=REVERSE source=fixture set_A=5.000 Vrms=230.000 Irms=5.000 W=-1150.000 VA=1150.000 PF=-1.0000 import_Wh=4.48665 export_Wh=0.89444 synthetic_s=21.840 windows=273 late_windows=0
+FIXTURE 0A
+METER mode=REVERSE source=fixture set_A=0.000 Vrms=230.000 Irms=0.000 W=0.000 VA=0.000 PF=NA import_Wh=4.48665 export_Wh=0.89444 synthetic_s=22.400 windows=280 late_windows=0
+HOLD=ON
+ENERGY RESET
+SELFTEST 35/35
+METER mode=REVERSE source=fixture set_A=0.000 Vrms=230.000 Irms=0.000 W=0.000 VA=0.000 PF=NA import_Wh=0.00000 export_Wh=0.00000 synthetic_s=0.000 windows=0 late_windows=1

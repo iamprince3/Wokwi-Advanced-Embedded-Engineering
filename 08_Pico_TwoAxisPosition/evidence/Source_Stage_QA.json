@@ -1,0 +1,14 @@
+{
+  "project": "08_Pico_TwoAxisPosition",
+  "diagram_json_valid": true,
+  "documented_component_pin_name_static_check": true,
+  "part_count": 31,
+  "wire_count": 59,
+  "host_shim_compile_warnings": 0,
+  "host_shim_passed_groups": 19,
+  "native_wokwi_runtime": "NOT_RUN",
+  "native_plan_cases": 11,
+  "scope": "Source/static and host-shim software checks only; no actual board runtime or physical validation.",
+  "official_wokwi_cli_lint": "v0.29.1 --offline --warnings-as-errors: exit 0, zero warnings/errors",
+  "official_lint_info": "none"
+}

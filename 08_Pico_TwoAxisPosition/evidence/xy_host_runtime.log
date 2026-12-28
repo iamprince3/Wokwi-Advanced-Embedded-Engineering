@@ -1,0 +1,21 @@
+PASS X01 drivers disabled initial
+PASS X02 requires home
+PASS X03 seek X
+PASS X04 X backoff waits for release
+PASS X05 X slow latch
+PASS X06 X home set zero, seek Y
+PASS X07 Y backoff
+PASS X08 Y slow latch
+PASS X09 homed coordinates
+  positions=310,220 pulses=310,220
+PASS X10 DDA exact coordinated emitted pulse counts
+PASS X11 reverse target exactly zero
+PASS X12 reject out-of-range command
+PASS X13 reject nonfinite
+PASS X14 hard directional limit fault
+PASS X15 reset requires rehome
+PASS X16 E-stop disable
+PASS X17 cannot reset active E-stop
+PASS X18 reset only after released
+PASS X19 home seek watchdog
+HOST_SHIM_GROUPS 19/19

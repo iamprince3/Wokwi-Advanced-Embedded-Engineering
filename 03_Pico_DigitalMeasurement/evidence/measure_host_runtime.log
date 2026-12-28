@@ -1,0 +1,12 @@
+  clock cycles=100 periodSum=100000 highSum=50000
+PASS D01 actual ISR function via host shim 1kHz/50%
+  PWM cycles=50 periodSum=200000 highSum=50000
+PASS D02 250Hz/25% injected edge intervals
+PASS D03 no new complete cycle does not infer frequency
+PASS D04 command mapping
+PASS D05 invalid command rejects
+PASS D06 zero duty command
+PASS D07 full duty command
+PASS D08 potentiometer control
+PASS D09 rollover-safe capture
+HOST_SHIM_GROUPS 9/9

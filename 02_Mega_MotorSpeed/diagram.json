@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "author": "Project contributors",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 20,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -32,
+      "left": 20,
+      "attrs": {
+        "text": "02 | MOTOR SPEED CONTROL / VIRTUAL PLANT"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "scope",
+      "top": -7,
+      "left": 20,
+      "attrs": {
+        "text": "D7 -> D2 tach loopback; PWM LED is command, not a motor"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "sp",
+      "top": 15,
+      "left": 370,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "spt",
+      "top": -14,
+      "left": 355,
+      "attrs": {
+        "text": "SETPOINT"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "load",
+      "top": 15,
+      "left": 480,
+      "attrs": {
+        "value": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "loadt",
+      "top": -14,
+      "left": 475,
+      "attrs": {
+        "text": "LOAD"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 300,
+      "left": 540,
+      "attrs": {
+        "filename": "motor_tach_pwm"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "analyzert",
+      "top": 273,
+      "left": 520,
+      "attrs": {
+        "text": "DIGITAL EVIDENCE"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "start",
+      "top": 135,
+      "left": 350,
+      "attrs": {
+        "color": "green",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "starttxt",
+      "top": 111,
+      "left": 346,
+      "attrs": {
+        "text": "START"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "stop",
+      "top": 135,
+      "left": 455,
+      "attrs": {
+        "color": "red",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "stoptxt",
+      "top": 111,
+      "left": 451,
+      "attrs": {
+        "text": "STOP"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "reset",
+      "top": 240,
+      "left": 350,
+      "attrs": {
+        "color": "blue",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "resettxt",
+      "top": 216,
+      "left": 346,
+      "attrs": {
+        "text": "RESET"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "loss",
+      "top": 250,
+      "left": 460,
+      "attrs": {
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "losstxt",
+      "top": 226,
+      "left": 450,
+      "attrs": {
+        "text": "TACH LOSS (right)"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pwmLedr",
+      "top": 360,
+      "left": 360,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pwmLed",
+      "top": 360,
+      "left": 430,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pwmLedtxt",
+      "top": 332,
+      "left": 360,
+      "attrs": {
+        "text": "PWM COMMAND"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "runLedr",
+      "top": 430,
+      "left": 360,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "runLed",
+      "top": 430,
+      "left": 430,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "runLedtxt",
+      "top": 402,
+      "left": 360,
+      "attrs": {
+        "text": "RUN"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "faultLedr",
+      "top": 500,
+      "left": 360,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "faultLed",
+      "top": 500,
+      "left": 430,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "faultLedtxt",
+      "top": 472,
+      "left": 360,
+      "attrs": {
+        "text": "FAULT"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mega:7",
+      "mega:2",
+      "purple",
+      []
+    ],
+    [
+      "mega:A0",
+      "sp:SIG",
+      "blue",
+      []
+    ],
+    [
+      "mega:5V",
+      "sp:VCC",
+      "red",
+      []
+    ],
+    [
+      "mega:GND.2",
+      "sp:GND",
+      "black",
+      []
+    ],
+    [
+      "mega:A1",
+      "load:SIG",
+      "blue",
+      []
+    ],
+    [
+      "mega:5V",
+      "load:VCC",
+      "red",
+      []
+    ],
+    [
+      "mega:GND.2",
+      "load:GND",
+      "black",
+      []
+    ],
+    [
+      "mega:9",
+      "logic:D0",
+      "purple",
+      []
+    ],
+    [
+      "mega:7",
+      "logic:D1",
+      "purple",
+      []
+    ],
+    [
+      "mega:2",
+      "logic:D2",
+      "purple",
+      []
+    ],
+    [
+      "mega:26",
+      "logic:D3",
+      "purple",
+      []
+    ],
+    [
+      "mega:27",
+      "logic:D4",
+      "purple",
+      []
+    ],
+    [
+      "mega:23",
+      "logic:D5",
+      "purple",
+      []
+    ],
+    [
+      "mega:24",
+      "logic:D6",
+      "purple",
+      []
+    ],
+    [
+      "mega:25",
+      "logic:D7",
+      "purple",
+      []
+    ],
+    [
+      "mega:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "mega:22",
+      "start:1.l",
+      "orange",
+      []
+    ],
+    [
+      "start:2.l",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "mega:23",
+      "stop:1.l",
+      "orange",
+      []
+    ],
+    [
+      "stop:2.l",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "mega:25",
+      "reset:1.l",
+      "orange",
+      []
+    ],
+    [
+      "reset:2.l",
+      "mega:GND.4",
+      "black",
+      []
+    ],
+    [
+      "mega:24",
+      "loss:2",
+      "orange",
+      []
+    ],
+    [
+      "loss:3",
+      "mega:GND.5",
+      "black",
+      []
+    ],
+    [
+      "mega:9",
+      "pwmLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "pwmLedr:2",
+      "pwmLed:A",
+      "blue",
+      []
+    ],
+    [
+      "pwmLed:C",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "mega:26",
+      "runLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "runLedr:2",
+      "runLed:A",
+      "blue",
+      []
+    ],
+    [
+      "runLed:C",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "mega:27",
+      "faultLedr:1",
+      "blue",
+      []
+    ],
+    [
+      "faultLedr:2",
+      "faultLed:A",
+      "blue",
+      []
+    ],
+    [
+      "faultLed:C",
+      "mega:GND.3",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

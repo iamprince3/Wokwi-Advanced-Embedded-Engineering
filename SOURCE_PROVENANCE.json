@@ -1,0 +1,172 @@
+[
+  {
+    "id": "01",
+    "source_archive_sha256": "d86ff931778eff2824f87a36a956460a6390cc3c6c48fc9b71b93b424d71bf0d",
+    "source_archive_member_count": 9,
+    "firmware": {
+      "path": "01_EV_Battery/sketch.ino",
+      "original_sha256": "659daa90f9ff8986f68b241c5c6302e4498813e9e971cbd175539bb16bd2359c",
+      "candidate_sha256": "659daa90f9ff8986f68b241c5c6302e4498813e9e971cbd175539bb16bd2359c",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "01_EV_Battery/diagram.json",
+      "original_sha256": "2afcede70e6ad7190c251b11dc0d022304b3d4139618e91b876af5298b49035b",
+      "candidate_sha256": "ab88d5c078d0b4cde6ba84861f8c206e77ee799f3af1fb02a81fd8d8970e5907",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "02",
+    "source_archive_sha256": "27fd7706f3c3692f7c89df0b3ed59723aa36528acce1cfa7d980f4eefb6189b1",
+    "source_archive_member_count": 18,
+    "firmware": {
+      "path": "02_Mega_MotorSpeed/sketch.ino",
+      "original_sha256": "01c4c37b8f0a16b04e1ed3f7737ac6cbd0f1ae964d2b9aa5617ba7f91951d093",
+      "candidate_sha256": "01c4c37b8f0a16b04e1ed3f7737ac6cbd0f1ae964d2b9aa5617ba7f91951d093",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "02_Mega_MotorSpeed/diagram.json",
+      "original_sha256": "f8b8c6f8dff2730a10fe741620e3151c3391472a21a7a4f0d352b9de8b9ae4a7",
+      "candidate_sha256": "df4d5bd01ceb5d8ff3cdf632e4049938e21557de2e4794cc387797edc470146d",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "03",
+    "source_archive_sha256": "df05166e2ef0318d9adbfb9dbbed0f593f1865d36959e677b37969ad32221dc5",
+    "source_archive_member_count": 17,
+    "firmware": {
+      "path": "03_Pico_DigitalMeasurement/sketch.ino",
+      "original_sha256": "805b3bf952debb065a2d1123e55015d24a081e7369cc3a2c4bb3e05bd70179de",
+      "candidate_sha256": "805b3bf952debb065a2d1123e55015d24a081e7369cc3a2c4bb3e05bd70179de",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "03_Pico_DigitalMeasurement/diagram.json",
+      "original_sha256": "a963a4981eed82c655e7e08df7e16627bd58baecb09a9bb8c6117fa82b8c0293",
+      "candidate_sha256": "e639d6e5d0406d534dfdc36c4e84883a2b105984448dcdfa31679881f9027d7b",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "04",
+    "source_archive_sha256": "4c13a1e3ea75dda65e6e5a4458079e053a857bd4aff635a11f18f0da2f6cbd06",
+    "source_archive_member_count": 9,
+    "firmware": {
+      "path": "04_Modbus_RTU/sketch.ino",
+      "original_sha256": "b0ab7681113e4bb9f955a158ba2b133b2ab4a82f189def7179e1a89ff4152a7f",
+      "candidate_sha256": "b0ab7681113e4bb9f955a158ba2b133b2ab4a82f189def7179e1a89ff4152a7f",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "04_Modbus_RTU/diagram.json",
+      "original_sha256": "15f6b540a5f1204d4c0e46a3b4bf212f69f71783fd2a4f1ebb42755dda04c4b3",
+      "candidate_sha256": "1360a3424393831a412e9ffe034edec0d01ae37ea7d0a052565eec1612391072",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "05",
+    "source_archive_sha256": "9e00c6c72154683551f3ed15e764c091da5e09bb3da384247f18764514be309f",
+    "source_archive_member_count": 11,
+    "firmware": {
+      "path": "05_RTOS_Sensor_Controller/sketch.ino",
+      "original_sha256": "461e3f828acf420a48d4e70dcdcf39fb27ac1bcdda4c7b8248576d7bdde6716d",
+      "candidate_sha256": "461e3f828acf420a48d4e70dcdcf39fb27ac1bcdda4c7b8248576d7bdde6716d",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "05_RTOS_Sensor_Controller/diagram.json",
+      "original_sha256": "d16cfdd49446cfbd1dba20cc2ceacf41419f262e387ca00529dedc3f07d589dc",
+      "candidate_sha256": "42664d5e263b9b592a0579a07eb98c94ba2189326242df50fe025e2a7a58d6be",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "06",
+    "source_archive_sha256": "e15c7804beb340448c6bd3ec413e10408605b0e4187553d418487afec42b7f54",
+    "source_archive_member_count": 11,
+    "firmware": {
+      "path": "06_Environmental_IoT_Node/sketch.ino",
+      "original_sha256": "e6fb5b8b22a60072f5b4f1dc12d131b46b40a4516c59b5f1f106ef6ac3aa03f8",
+      "candidate_sha256": "e6fb5b8b22a60072f5b4f1dc12d131b46b40a4516c59b5f1f106ef6ac3aa03f8",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "06_Environmental_IoT_Node/diagram.json",
+      "original_sha256": "be188573fe0818e405779c48e179f8edd5d261be743345e5a05c0db6f3953d6c",
+      "candidate_sha256": "d3c2f542affc98877637504ed276f742659bdf88eaf8766ea91077125b478e9a",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "07",
+    "source_archive_sha256": "f937cee3489223529f9454d063e548983e027ba158178b507a4ceaf4ecfa33cc",
+    "source_archive_member_count": 10,
+    "firmware": {
+      "path": "07_Intelligent_Event_Logger/sketch.ino",
+      "original_sha256": "adec728e4e5fb04a67054ddb6d231c918f649e537132893ea5c35c40fa923992",
+      "candidate_sha256": "adec728e4e5fb04a67054ddb6d231c918f649e537132893ea5c35c40fa923992",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "07_Intelligent_Event_Logger/diagram.json",
+      "original_sha256": "23d12d802a620ba8d002eb8814ebc44feba6bb82807fcc070fc906de61fdc656",
+      "candidate_sha256": "8175f91c7a3410aa475ccad57ea547618239c1c273002af762996dc01982a176",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "08",
+    "source_archive_sha256": "f8e041152450455baa97be50ba2c032a1a7ee9b7da437ca6766e01b719ab6c18",
+    "source_archive_member_count": 17,
+    "firmware": {
+      "path": "08_Pico_TwoAxisPosition/sketch.ino",
+      "original_sha256": "28cacd6a608c8e12ec8a625032a098ec7d6e393b53dab72a2586c30eb2f695d0",
+      "candidate_sha256": "28cacd6a608c8e12ec8a625032a098ec7d6e393b53dab72a2586c30eb2f695d0",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "08_Pico_TwoAxisPosition/diagram.json",
+      "original_sha256": "235a417773db4f0159c9544e580703a99fdb99d2cf5e35e9221f9f0cc14968eb",
+      "candidate_sha256": "6d976edd1bb6a43143c6441719899d77e734964f53e700847ea679885ecbd5fd",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "09",
+    "source_archive_sha256": "ea0bc3dbc79cd45895763ee1dc7f9711078291506640ff1a3ff1d18580e11330",
+    "source_archive_member_count": 10,
+    "firmware": {
+      "path": "09_Embedded_Power_Energy_Meter/sketch.ino",
+      "original_sha256": "c0a5ae01b4190ac85efeb851ea98d3bb5e420d49abb6126442eb0915953627b7",
+      "candidate_sha256": "c0a5ae01b4190ac85efeb851ea98d3bb5e420d49abb6126442eb0915953627b7",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "09_Embedded_Power_Energy_Meter/diagram.json",
+      "original_sha256": "27ac048e5a9dde2f32210ea524f8af6a11829dd61df03b75de3e4f6746381162",
+      "candidate_sha256": "c70b8c81a1fbda09add7821bd9666cbbbac60322894ae5ca37f2863fcad1d3f2",
+      "metadata_only_sanitized": true
+    }
+  },
+  {
+    "id": "10",
+    "source_archive_sha256": "22db72f384246d576574b827cb018c87bc1aa21e526732bd5108ecb629284b47",
+    "source_archive_member_count": 9,
+    "firmware": {
+      "path": "10_Industrial_Controller/sketch.ino",
+      "original_sha256": "89826f0155d6b207a702b11a49bb2bfb189b9964236e9f9462a0eb6812f87f61",
+      "candidate_sha256": "89826f0155d6b207a702b11a49bb2bfb189b9964236e9f9462a0eb6812f87f61",
+      "metadata_only_sanitized": false
+    },
+    "diagram": {
+      "path": "10_Industrial_Controller/diagram.json",
+      "original_sha256": "b34bc53241949c18f8b5875713c839f255ef11ef34c2ca3829938e1459901d6a",
+      "candidate_sha256": "c37db16b5b0bfd9d53ce828a1ba8f10f20a91cce278d4c3ed80a848a3b698a87",
+      "metadata_only_sanitized": true
+    }
+  }
+]

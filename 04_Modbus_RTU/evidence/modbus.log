@@ -1,0 +1,31 @@
+SELFTEST 11/11
+MODBUS RTU 9600 8N2 | UART1<->UART2 fixture | r read, w write, c corrupt, a wrong address, e exception, t truncated, s auto, h selftest
+CLIENT TX 01 03 00 00 00 02 C4 0B 
+SERVER RX 01 03 00 00 00 02 C4 0B 
+SERVER TX 01 03 04 02 00 00 00 FB 8B 
+CLIENT RX 01 03 04 02 00 00 00 FB 8B 
+VALID RESPONSE | expected scenario r | ok 1 errors 0 timeout 0 exception 0
+CLIENT TX 01 06 00 01 12 34 D5 7D 
+SERVER RX 01 06 00 01 12 34 D5 7D 
+SERVER TX 01 06 00 01 12 34 D5 7D 
+CLIENT RX 01 06 00 01 12 34 D5 7D 
+VALID RESPONSE | expected scenario w | ok 2 errors 0 timeout 0 exception 0
+CLIENT TX 01 03 00 00 00 02 C4 0A 
+SERVER RX 01 03 00 00 00 02 C4 0A 
+SERVER DROP
+TIMEOUT | expected scenario c | ok 2 errors 0 timeout 1 exception 0
+CLIENT TX 02 03 00 00 00 02 C4 38 
+SERVER RX 02 03 00 00 00 02 C4 38 
+SERVER DROP
+TIMEOUT | expected scenario a | ok 2 errors 0 timeout 2 exception 0
+CLIENT TX 01 03 00 09 00 02 14 09 
+SERVER RX 01 03 00 09 00 02 14 09 
+SERVER TX 01 83 02 C0 F1 
+CLIENT RX 01 83 02 C0 F1 
+EXCEPTION | expected scenario e | ok 2 errors 0 timeout 2 exception 1
+CLIENT TX 01 03 00 00 
+SERVER RX 01 03 00 00 
+SERVER DROP
+TIMEOUT | expected scenario t | ok 2 errors 0 timeout 3 exception 1
+FIXTURE COMPLETE; use serial commands to repeat
+MODBUS host assertions 352, mocked UART fixture 6 scenarios expected outcomes observed

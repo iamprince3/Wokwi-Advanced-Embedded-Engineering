@@ -1,0 +1,10 @@
+case,operator_action,expected_target,required_evidence,observed,status
+N-D01,Start with reference switch left,"CLOCK_MEASURED ~1000 Hz ±2%, duty 50 ±3 pct stable gate",Serial+diagram,"Independent clock 1000.000 Hz, 50.00%, 1000 complete cycles in full gate.",PASS
+N-D02,F 500; D 25; wait 2 gates,"PWM measured ~500 Hz ±2%, duty 25 ±3 pct",Serial and VCD,Stable 500.000 Hz / 25.00%; separate native VCD captures 500Hz stable periods.,PASS
+N-D03,F 2000; D 75,"PWM measured ~2000 Hz ±3%, duty 75 ±4 pct",Serial and VCD,Stable 2000.000Hz / 75.00%; separate native VCD captures 2000Hz stable periods.,PASS
+N-D04,Reference switch right,"After full gate no complete cycle, level LOW; raw clock separate",Serial + analyzer,Actual switch right: CLOCK no complete cycle LOW; PWM still 2kHz75% and clock restored left.,PASS
+N-D05,D 0; wait 2 gates,"No complete cycle, LOW",Serial,"After full gate, D0 no complete cycle level LOW.",PASS
+N-D06,D 100; wait 2 gates,"No complete cycle, HIGH",Serial,"After full gate, D100 no complete cycle level HIGH.",PASS
+N-D07,F 2001 / D -1,Rejected; current command retained,Serial,"Both F2001 and D-1 rejected, original command retained.",PASS
+N-D08,POT then rotate duty knob,"Requested changes, measured duty follows stable gate",Serial and VCD,"POT_MODE restored ADC512 midpoint command50%, measured 2000Hz50%; actual knob rotation not exercised.",PARTIAL
+N-D09,Stop simulation,Original VCD export if supported,VCD,"Native separate repeat exported original VCD 1,676,682B; native stop verified.",PASS

@@ -1,0 +1,8 @@
+Verified observation record, not an exported or independently timed serial log.
+Native browser test, 28 Dec 2026; official Wokwi Blue Pill example copied into an unsaved editor, firmware and diagram clipboard readback matched text (trailing whitespace normalized). Initial build failed due to CMSIS RESET symbol collision. v3 renames RESET to RESET_PIN; no change to circuit or algorithm. Native compiler then succeeded.
+Observed embedded serial SELFTEST 15/15.
+Nominal: CELL mV 3671 3671 3671 3671 | T C 24 | spread mV 0 | SOC estimate % 55 | FAN PWM 0 | permit 1 | fault OK
+Manual Home on cell1: CELL mV 2500 3671 3671 3671 | T C 24 | spread mV 1171 | SOC estimate % 31 | FAN PWM 255 | permit 0 | fault SENSOR
+During manual sweep UV and OV observed; 2896 mV UV, 3899 mV output still latched OV after earlier excursion to rail. Normalizing cell1 slider to value 600 restored CELL mV 3671 3671 3671 3671 | T C 24 | spread mV 0 | SOC estimate % 55 | FAN PWM 0 | permit 0 | fault UV.
+Holding actual RESET pushbutton 1000 ms restored CELL mV 3671 3671 3671 3671 | T C 24 | spread mV 0 | SOC estimate % 55 | FAN PWM 0 | permit 1 | fault OK.
+LED outputs matched visible states. This tests virtual rail, UV/OV sweep, latch persistence and reset, not a separately controlled thermal trip, calibration interaction or physical protection. Simulation stopped and unsaved tab retained (1101355086). 

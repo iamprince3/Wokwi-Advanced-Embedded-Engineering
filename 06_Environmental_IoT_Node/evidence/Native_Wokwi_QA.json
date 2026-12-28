@@ -1,0 +1,35 @@
+{
+  "project": "06_Environmental_IoT_Node",
+  "actual_observed_native_serial_excerpt_count": 8,
+  "native_observed_checks": {
+    "native_boot": true,
+    "native_wifi": true,
+    "nominal_valid": true,
+    "hot_alarm": true,
+    "hysteresis_hold": true,
+    "normal_clear": true,
+    "dark_adc": true,
+    "fault_null": true,
+    "native_recovery": true,
+    "sequence_sample_rate": true
+  },
+  "native_checks_passed": 10,
+  "host_control_assertions_passed": 48989,
+  "browser_clipboard_readback_fnv64": {
+    "sketch.ino": "40207205f3684ff2",
+    "diagram.json": "cecf0e90e3dee6d2",
+    "libraries.txt": "6a88f084389bcb78"
+  },
+  "local_sha256": {
+    "sketch.ino": "e6fb5b8b22a60072f5b4f1dc12d131b46b40a4516c59b5f1f106ef6ac3aa03f8",
+    "diagram.json": "be188573fe0818e405779c48e179f8edd5d261be743345e5a05c0db6f3953d6c",
+    "libraries.txt": "3d3ff6f0d618c25bb9d6043166739a233f1f68c4bd788e8390b15b288b4cdc83"
+  },
+  "source_match_verified": true,
+  "native_wokwi_url": "https://wokwi.com/projects/new/esp32",
+  "unsaved_temporary_lab": true,
+  "serial_excerpt_provenance": "Verbatim selected native Wokwi Serial Monitor records visible in CUA; not a full exported machine log and not host-generated. Original browser readout and screenshots were observed. No screenshot file exported by documented browser interface.",
+  "scope": "Native visible compilation/run successful, 23 records through 59,371ms. Wokwi-GUEST association observed in site toolbar and serial; no HTTP/MQTT or external data transmission. Wi-Fi disconnection/retry host logic only.",
+  "official_cli_lint": "0 errors, 0 warnings, 1 informational note: board-esp32-devkit-c-v4 default editor board type is undocumented in CLI catalog but native simulator actually compiled and ran it.",
+  "video": "No actual continuous screen recording was produced; recording plan included separately."
+}

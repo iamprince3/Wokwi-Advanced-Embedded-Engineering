@@ -1,0 +1,13 @@
+{
+  "records_verified": 12,
+  "last_seq": 12,
+  "boot_generations": 2,
+  "codes": {
+    "1": 2,
+    "2": 1,
+    "3": 8,
+    "4": 1
+  },
+  "dropped_events_recorded": 5,
+  "scope": "Serial transcript consistency only; not physical storage or power-loss validation"
+}

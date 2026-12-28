@@ -1,0 +1,31 @@
+{
+  "project": "05_RTOS_Sensor_Controller",
+  "actual_observed_native_serial_excerpt_count": 8,
+  "native_observed_checks": {
+    "native_boot": true,
+    "nominal": true,
+    "sample_rate_10hz": true,
+    "high_alarm": true,
+    "hysteresis_hold": true,
+    "low_clear": true,
+    "two_key_events": true,
+    "selected_records_no_reported_errors": true
+  },
+  "native_checks_passed": 8,
+  "host_control_assertions_passed": 12336,
+  "browser_clipboard_readback_fnv64": {
+    "sketch.ino": "c14c6e98c12b6e70",
+    "diagram.json": "204d6cbf7f38eecb"
+  },
+  "local_sha256": {
+    "sketch.ino": "461e3f828acf420a48d4e70dcdcf39fb27ac1bcdda4c7b8248576d7bdde6716d",
+    "diagram.json": "d16cfdd49446cfbd1dba20cc2ceacf41419f262e387ca00529dedc3f07d589dc"
+  },
+  "source_match_verified": true,
+  "native_wokwi_url": "https://wokwi.com/projects/new/esp32",
+  "unsaved_temporary_lab": true,
+  "serial_excerpt_provenance": "Verbatim selected native Wokwi Serial Monitor records visible in CUA; not a full exported machine log and not host-generated. Original browser readout and screenshots were observed. No screenshot file exported by documented browser interface.",
+  "scope": "Native visible compilation/run successful, 411 samples at 41,528 ms; not a physical real-time guarantee. Stale/queue overload not induced in Wokwi.",
+  "official_cli_lint": "0 errors, 0 warnings, 1 informational note: board-esp32-devkit-c-v4 default editor board type is undocumented in CLI catalog but native simulator actually compiled and ran it.",
+  "video": "No actual continuous screen recording was produced; recording plan included separately."
+}

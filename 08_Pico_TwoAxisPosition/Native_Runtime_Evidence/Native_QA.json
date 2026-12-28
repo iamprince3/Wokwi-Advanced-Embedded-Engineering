@@ -1,0 +1,11 @@
+{
+  "source_sha256": "28cacd6a608c8e12ec8a625032a098ec7d6e393b53dab72a2586c30eb2f695d0",
+  "diagram_sha256": "235a417773db4f0159c9544e580703a99fdb99d2cf5e35e9221f9f0cc14968eb",
+  "vcd_sha256": "bdf7ffc9fe9ecaf958cd1ccb3f92b96ed3781dfe56666fc7f4dec334e26b68f6",
+  "vcd_bytes": 121077,
+  "cases": 11,
+  "pass": 9,
+  "partial": 2,
+  "not_run": 0,
+  "scope": "Genuine Wokwi browser compile/run and original downloaded VCD only; no physical hardware. Source unchanged vs v2. Runtime records are selected literal observed serial excerpts with context, not full raw console dump. Native screenshot emitted but file unavailable (read-only)."
+}

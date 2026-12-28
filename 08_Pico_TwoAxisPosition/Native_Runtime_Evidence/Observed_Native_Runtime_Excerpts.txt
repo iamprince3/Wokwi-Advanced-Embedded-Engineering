@@ -1,0 +1,32 @@
+NATIVE WOKWI RUN EVIDENCE (28 Dec 2026)
+Exact firmware and diagram editor readbacks 7486 and 9445 chars. Actual Pico compile/run. Physical virtual home button and 4 limit switches, A4988 driver models and motor step-count visuals.
+PICO_XY_READY open-loop virtual position; REQUIRE_HOME; manual simulated limit switches
+MOVE_REJECTED HOME_REQUIRED
+STATE SEEK_X
+STATE BACK_X
+STATE REL_X
+STATE LATCH_X
+STATE SEEK_Y
+STATE BACK_Y
+STATE REL_Y
+STATE LATCH_Y
+STATE HOMED
+HOME_DONE X0 Y0 RELEASE_HOME_SWITCHES
+POS state=HOMED valid=1 x_steps=0 y_steps=0 x_mm=0.00 y_mm=0.00
+Observed motor display at home X=-319 Y=-803 (physical virtual homing movements, logical origin reset). MOVE12.4 8.8:
+MOVE_DONE POS state=HOMED valid=1 x_steps=310 y_steps=220 x_mm=12.40 y_mm=8.80
+Virtual motor display X=-9 Y=-583; actual relative change +310/+220, and VCD independent pulse counts 310/220.
+MOVE_DONE POS state=HOMED valid=1 x_steps=0 y_steps=0 x_mm=0.00 y_mm=0.00
+Motor counters exactly returned -319/-803. Invalid MOVE41 0 and MOVE nan1 rejected as INVALID_OR_SOFT_LIMIT. 
+XMAX asserted before MOVE20 0 (not after motion had started):
+STATE FAULT
+FAULT X_LIMIT
+POS state=FAULT valid=0 x_steps=0 y_steps=0 x_mm=0.00 y_mm=0.00
+Actual red LED lit, VCD confirms enable D4 high inactive immediately after fault. Released limit; actual RESET button:
+STATE UNHOMED
+RESET_OK REQUIRE_HOME
+Physical momentary E-STOP button produced STATE FAULT / FAULT E_STOP_OR_CONFLICT; reset after release returned UNHOMED. Held E-STOP during simultaneous RESET not executed. 
+HOME with no MIN assertion:
+FAULT X_HOME_TIMEOUT
+POS state=FAULT valid=0 x_steps=0 y_steps=0 x_mm=0.00 y_mm=0.00
+Actual downloaded Wokwi VCD original; elapsed 54.000015336s, X timeout 1500 actual STEP rising edges. Verified simulation stopped and Actual screen captures emitted; file export unavailable, no video. Open-loop estimated position, manually operated virtual limits, no real machine positional accuracy or safety cert claims.

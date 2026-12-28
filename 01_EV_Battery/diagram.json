@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "author": "Project contributors",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-stm32-bluepill",
+      "id": "mcu",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "left": -250,
+      "top": -220,
+      "attrs": {
+        "text": "BMS-4 | Synthetic cell monitor"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pot_label0",
+      "left": -310,
+      "top": -180,
+      "attrs": {
+        "text": "CELL 1"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p0",
+      "left": -300,
+      "top": -155,
+      "attrs": {
+        "value": "600"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pot_label1",
+      "left": -202,
+      "top": -180,
+      "attrs": {
+        "text": "CELL 2"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p1",
+      "left": -192,
+      "top": -155,
+      "attrs": {
+        "value": "600"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pot_label2",
+      "left": -94,
+      "top": -180,
+      "attrs": {
+        "text": "CELL 3"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p2",
+      "left": -84,
+      "top": -155,
+      "attrs": {
+        "value": "600"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pot_label3",
+      "left": 14,
+      "top": -180,
+      "attrs": {
+        "text": "CELL 4"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p3",
+      "left": 24,
+      "top": -155,
+      "attrs": {
+        "value": "600"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "pot_label4",
+      "left": 122,
+      "top": -180,
+      "attrs": {
+        "text": "TEMP"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p4",
+      "left": 132,
+      "top": -155,
+      "attrs": {
+        "value": "359"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "permit",
+      "left": 210,
+      "top": 10,
+      "attrs": {
+        "color": "green",
+        "label": "PERMIT"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_permit",
+      "left": 200,
+      "top": 60,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "alarm",
+      "left": 300,
+      "top": 10,
+      "attrs": {
+        "color": "red",
+        "label": "FAULT"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_alarm",
+      "left": 290,
+      "top": 60,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "fan",
+      "left": 390,
+      "top": 10,
+      "attrs": {
+        "color": "blue",
+        "label": "FAN PWM"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_fan",
+      "left": 380,
+      "top": 60,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "reset",
+      "left": 210,
+      "top": 150,
+      "attrs": {
+        "color": "blue",
+        "label": "RESET"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "p0:SIG",
+      "mcu:A0",
+      "orange",
+      []
+    ],
+    [
+      "p0:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "p0:VCC",
+      "mcu:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "p1:SIG",
+      "mcu:A1",
+      "orange",
+      []
+    ],
+    [
+      "p1:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "p1:VCC",
+      "mcu:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "p2:SIG",
+      "mcu:A2",
+      "orange",
+      []
+    ],
+    [
+      "p2:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "p2:VCC",
+      "mcu:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "p3:SIG",
+      "mcu:A3",
+      "orange",
+      []
+    ],
+    [
+      "p3:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "p3:VCC",
+      "mcu:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "p4:SIG",
+      "mcu:A4",
+      "orange",
+      []
+    ],
+    [
+      "p4:GND",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "p4:VCC",
+      "mcu:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "mcu:B0",
+      "r_permit:1",
+      "green",
+      []
+    ],
+    [
+      "r_permit:2",
+      "permit:A",
+      "green",
+      []
+    ],
+    [
+      "permit:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:B1",
+      "r_alarm:1",
+      "red",
+      []
+    ],
+    [
+      "r_alarm:2",
+      "alarm:A",
+      "red",
+      []
+    ],
+    [
+      "alarm:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:A6",
+      "r_fan:1",
+      "blue",
+      []
+    ],
+    [
+      "r_fan:2",
+      "fan:A",
+      "blue",
+      []
+    ],
+    [
+      "fan:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "reset:1.l",
+      "mcu:B12",
+      "blue",
+      []
+    ],
+    [
+      "reset:2.l",
+      "mcu:GND.2",
+      "black",
+      []
+    ],
+    [
+      "mcu:A9",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "mcu:A10",
+      "$serialMonitor:TX",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always"
+  }
+}

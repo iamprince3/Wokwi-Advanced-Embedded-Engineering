@@ -1,0 +1,31 @@
+project,case,original_status,cumulative_status,observed_case,evidence_file
+02_Mega_MotorSpeed,N-M01,PASS,PASS,"Actual native boot STOP, PWM 0, ready.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M02,PASS,PASS,"First run sensed 1195–1203.2 RPM, duty 102–103 across multiple gates. Separate retest VCD verified tach electrical loopback with default 1201 RPM.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M03,PASS,PASS,"First run load=50, sensed1199.8/1201.1 RPM, PWM124 > 103.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M04,PASS,PASS,"First run SP2400/load100, model1950 actual virtual achievable ceiling, PWM255; measured1937–1942.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M05,PASS,PASS,"Second run STOP pushbutton -> STOP PWM0, VCD D5 low to D3 run off ~0.536ms virtual.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M06,PASS,PASS,"Second run SP1000 LOAD0 serial START, sensed1001.4/998.5, PWM85.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M07,PASS,PASS,"Second run switch right -> FAULT TACH_TIMEOUT, PWM0 and red LED visibly lit; VCD loss to fault ~660.643ms virtual.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M08,PASS,PASS,"RESET_REJECTED while loss active; release + RESET_OK STOPPED, PWM0.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M09,PASS,PASS,"SP -1 rejected with range help, prior 1000 retained.",02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+02_Mega_MotorSpeed,N-M10,PASS,PASS,Second run native stop exported original VCD 143071 bytes; not first-run load/saturation.,02_Mega_MotorSpeed/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D01,PASS,PASS,"Independent clock 1000.000 Hz, 50.00%, 1000 complete cycles in full gate.",03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D02,PASS,PASS,Stable 500.000 Hz / 25.00%; separate native VCD captures 500Hz stable periods.,03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D03,PASS,PASS,Stable 2000.000Hz / 75.00%; separate native VCD captures 2000Hz stable periods.,03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D04,PASS,PASS,Actual switch right: CLOCK no complete cycle LOW; PWM still 2kHz75% and clock restored left.,03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D05,PASS,PASS,"After full gate, D0 no complete cycle level LOW.",03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D06,PASS,PASS,"After full gate, D100 no complete cycle level HIGH.",03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D07,PASS,PASS,"Both F2001 and D-1 rejected, original command retained.",03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+03_Pico_DigitalMeasurement,N-D08,PARTIAL,PASS,POT_MODE; native virtual knob ADC512→256→768; loopback 1kHz duty50.00→25.00→75.00 in complete gates.,03_Pico_DigitalMeasurement/Native_Retest_Supplement_v4/Supplemental_Case_Results.csv
+03_Pico_DigitalMeasurement,N-D09,PASS,PASS,"Native separate repeat exported original VCD 1,676,682B; native stop verified.",03_Pico_DigitalMeasurement/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X01,PASS,PASS,"Native initial UNHOMED valid0; MOVE12.4 8.8 rejected HOME_REQUIRED, enable inactive from VCD.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X02,PASS,PASS,"Actual HOME button, XMIN operation -> SEEK_X BACK_X REL_X LATCH_X SEEK_Y.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X03,PASS,PASS,"Actual YMIN operation -> BACK_Y REL_Y LATCH_Y HOMED, valid1 logical0/0, both minimum switches released.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X04,PASS,PASS,"Serial310/220 logical steps, independent motor delta +310/+220, exact VCD step counts.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X05,PASS,PASS,"Reverse return logical0/0 virtual motor raw count same −319/−803, VCD reverse 310/220.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X06,PASS,PASS,MOVE41 0 and MOVE nan1 both rejected INVALID_OR_SOFT_LIMIT.,08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X07,PARTIAL,PASS,MOVE40 40 from homed zero; live moving steps278/278; XMAX right while moving; stopped at305/305 valid0 FAULT X_LIMIT; VCD decoded305 actual STEP per axis and EN high inactive.,08_Pico_TwoAxisPosition/Native_Retest_Supplement_v4/Supplemental_Case_Results.csv
+08_Pico_TwoAxisPosition,N-X08,PASS,PASS,"Released limits RESET_OK REQUIRE_HOME, state UNHOMED.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X09,PARTIAL,PASS,Official Wokwi sticky Ctrl-click held E-stop; actual reset while held gave RESET_REJECTED; release+RESET_OK REQUIRE_HOME. VCD decoded GP12 active-low held4.333334664s.,08_Pico_TwoAxisPosition/Native_Retest_Supplement_v4/Supplemental_Case_Results.csv
+08_Pico_TwoAxisPosition,N-X10,PASS,PASS,"HOME no MIN -> X_HOME_TIMEOUT logical valid0; VCD X1500 pulses, enable high inactive thereafter.",08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv
+08_Pico_TwoAxisPosition,N-X11,PASS,PASS,Actual native simulator stop exported original VCD 121077 bytes.,08_Pico_TwoAxisPosition/Native_Runtime_Evidence/Native_Wokwi_Acceptance_Results.csv

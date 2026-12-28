@@ -1,0 +1,14 @@
+Device,ESP32 pin,Mode,Purpose
+DHT22 SDA,GPIO21,Digital bidirectional,Temperature and relative humidity
+DHT22 VCC,3V3,Supply,Virtual 3.3V
+DHT22 GND,GND.1,Reference,Common ground
+Photoresistor AO,GPIO34,ADC1 12-bit,Raw light measurement higher means darker
+Photoresistor VCC,3V3,Supply,Virtual 3.3V
+Photoresistor GND,GND.1,Reference,Common ground
+HOLD FAULT button contact 1,GPIO27,INPUT_PULLUP,Active-low deliberately invalidates DHT values
+HOLD FAULT button contact 2,GND.1,Reference,Common ground
+Blue WI-FI LED,GPIO26 via 220 ohm,OUTPUT,Actual Wokwi-GUEST associated status
+Red ALARM LED,GPIO25 via 220 ohm,OUTPUT,Validated temperature or humidity exceedance
+Yellow FAULT LED,GPIO23 via 220 ohm,OUTPUT,Invalid DHT or LDR input
+LED cathodes,GND.2,Reference,Common ground
+Serial TX/RX,UART0,115200 baud,Local JSON only

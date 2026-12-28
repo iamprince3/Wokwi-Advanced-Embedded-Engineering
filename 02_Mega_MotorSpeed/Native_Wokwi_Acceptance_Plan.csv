@@ -1,0 +1,11 @@
+﻿case,operator_action,expected_target,required_evidence,observed,status
+N-M01,Start simulator,"STOP, PWM zero; serial ready",Native UI screenshot+serial,,NOT_RUN
+N-M02,SP 1200; LOAD 0; START; wait stable,Measured tach RPM within 7% of target for 3 reports; PWM >0,Serial log and analyzer D0/D1,,NOT_RUN
+N-M03,LOAD 50; wait stable,Measured RPM returns within 7%; PWM greater than baseline,Serial before/after load,,NOT_RUN
+N-M04,SP 2400; LOAD 100,"Virtual achievable limit <2400 RPM, PWM near full 245–255; no fake tracking",Serial saturation and model,,NOT_RUN
+N-M05,Press STOP,"PWM zero, STOP state",Serial+LED,,NOT_RUN
+N-M06,SP 1000; LOAD 0; START,Fresh RUN with measured feedback,Serial+LED,,NOT_RUN
+N-M07,Switch tach loss right while stable,FAULT TACH_TIMEOUT and PWM zero,Serial+fault LED,,NOT_RUN
+N-M08,"RESET while loss active, then left+RESET","First reject, then STOP reset; does not run",Serial,,NOT_RUN
+N-M09,SP -1 or SP 2401,Reject invalid range; previous retained,Serial,,NOT_RUN
+N-M10,Stop simulation with analyzer,"Actual VCD export if available, no inferred waveform",Original VCD,,NOT_RUN

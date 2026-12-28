@@ -1,0 +1,2 @@
+HOST CORE ONLY: 35/35 baseline assertions passed
+HOST CORE ONLY: 20480 full-ADC-range/mode assertions passed

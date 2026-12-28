@@ -1,0 +1,14 @@
+ACTUAL WOKWI SUPPLEMENTAL RUN — 28 Dec 2026
+Exact unchanged 4454-character sketch and 3546-character diagram read back from native Wokwi and compiled successfully. No public save.
+POT_MODE
+Initial virtual knob ADC512, complete gate:
+MEAS_GATE ms=1000 pwm_command_hz=1000 pwm_command_pct=50
+PWM_MEASURED cycles=1000 rises=1000 frequency_hz=1000.000 duty_pct=50.00 period_us=1000.000
+Actual native Wokwi settable potentiometer slider changed to ADC256; complete gate:
+MEAS_GATE ms=1000 pwm_command_hz=1000 pwm_command_pct=25
+PWM_MEASURED cycles=1000 rises=1000 frequency_hz=1000.000 duty_pct=25.00 period_us=1000.000
+Actual native Wokwi slider changed to ADC768; complete gate:
+MEAS_GATE ms=1000 pwm_command_hz=1000 pwm_command_pct=75
+PWM_MEASURED cycles=1000 rises=1000 frequency_hz=1000.000 duty_pct=75.00 period_us=1000.000
+Mixed transition-gate duty 46.19% and 36.00% before steady gates. Actual simulator stopped and separate original VCD downloaded, SHA256 and counts decoded while file existed. Cloud executor disconnected before durable copy; after one recovery attempt actual VCD path no longer exists. Original new VCD bytes are NOT included or recoverable here. Previous v3 archive with earlier actual VCD remains intact in Drive. This supplement contains genuine observed serial excerpts and actual VCD analysis recorded before reset, not a waveform file; do not recreate VCD or claim it is attached.
+Cumulative 9/9 native case acceptance (previous 8 + supplemental N-D08); no physical hardware accuracy claim.

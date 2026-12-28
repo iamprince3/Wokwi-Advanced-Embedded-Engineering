@@ -1,0 +1,125 @@
+{
+  "original_file": "Position_Controller_Wokwi.vcd",
+  "time_unit": "ns",
+  "end_s": 54.000015336,
+  "scalar_records_including_initial_values": 7562,
+  "counts_by_channel": {
+    "D0": 4961,
+    "D1": 7,
+    "D2": 2567,
+    "D3": 5,
+    "D4": 6,
+    "D5": 4,
+    "D6": 6,
+    "D7": 6
+  },
+  "axis_step_groups": {
+    "X": [
+      {
+        "start_ns": 9704014184,
+        "end_ns": 10564760992,
+        "pulses": 216,
+        "dir": 0
+      },
+      {
+        "start_ns": 10571106992,
+        "end_ns": 10647149232,
+        "pulses": 20,
+        "dir": 1
+      },
+      {
+        "start_ns": 12907023800,
+        "end_ns": 13761437032,
+        "pulses": 123,
+        "dir": 0
+      },
+      {
+        "start_ns": 24038046744,
+        "end_ns": 24811701888,
+        "pulses": 310,
+        "dir": 1
+      },
+      {
+        "start_ns": 28471324896,
+        "end_ns": 29245031784,
+        "pulses": 310,
+        "dir": 0
+      },
+      {
+        "start_ns": 43937368256,
+        "end_ns": 49935567696,
+        "pulses": 1500,
+        "dir": 0
+      }
+    ],
+    "Y": [
+      {
+        "start_ns": 13771103344,
+        "end_ns": 15864205664,
+        "pulses": 524,
+        "dir": 0
+      },
+      {
+        "start_ns": 15871106232,
+        "end_ns": 15947214456,
+        "pulses": 20,
+        "dir": 1
+      },
+      {
+        "start_ns": 17573690400,
+        "end_ns": 19660812632,
+        "pulses": 299,
+        "dir": 0
+      },
+      {
+        "start_ns": 24040552128,
+        "end_ns": 24811702504,
+        "pulses": 220,
+        "dir": 1
+      },
+      {
+        "start_ns": 28473828536,
+        "end_ns": 29245032400,
+        "pulses": 220,
+        "dir": 0
+      }
+    ]
+  },
+  "active_low_enable_intervals": [
+    {
+      "start_ns": 0,
+      "x_pos": 0,
+      "x_neg": 0,
+      "y_pos": 0,
+      "y_neg": 0,
+      "end_ns": 961096
+    },
+    {
+      "start_ns": 9700005880,
+      "x_pos": 330,
+      "x_neg": 649,
+      "y_pos": 240,
+      "y_neg": 1043,
+      "end_ns": 34137997120
+    },
+    {
+      "start_ns": 43933354040,
+      "x_pos": 0,
+      "x_neg": 1500,
+      "y_pos": 0,
+      "y_neg": 0,
+      "end_ns": 49935582808
+    }
+  ],
+  "final_scalar_state": {
+    "D0": 0,
+    "D1": 0,
+    "D2": 0,
+    "D3": 0,
+    "D4": 1,
+    "D5": 1,
+    "D6": 1,
+    "D7": 1
+  },
+  "scope": "Computed only from the exact native Wokwi VCD, digital simulations; no physical timing or certified safety performance claim."
+}

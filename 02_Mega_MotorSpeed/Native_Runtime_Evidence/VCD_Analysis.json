@@ -1,0 +1,124 @@
+{
+  "original_file": "Motor_Fault_Retest_Wokwi.vcd",
+  "time_unit": "ns",
+  "end_s": 60.48586525,
+  "scalar_records_including_initial_values": 8927,
+  "counts_by_channel": {
+    "D0": 7819,
+    "D1": 543,
+    "D2": 543,
+    "D3": 5,
+    "D4": 3,
+    "D5": 4,
+    "D6": 4,
+    "D7": 6
+  },
+  "tach_loopback": {
+    "D1_records": 543,
+    "D2_records": 543,
+    "identical_levels_and_timestamps": true
+  },
+  "run_stop_fault_reset_events_ns": {
+    "D3": [
+      [
+        0,
+        0
+      ],
+      [
+        21396152937,
+        1
+      ],
+      [
+        25078014625,
+        0
+      ],
+      [
+        38841856375,
+        1
+      ],
+      [
+        43201300500,
+        0
+      ]
+    ],
+    "D4": [
+      [
+        0,
+        0
+      ],
+      [
+        43201130437,
+        1
+      ],
+      [
+        51854424625,
+        0
+      ]
+    ],
+    "D5": [
+      [
+        0,
+        0
+      ],
+      [
+        413875,
+        1
+      ],
+      [
+        25077479250,
+        0
+      ],
+      [
+        25594080750,
+        1
+      ]
+    ],
+    "D6": [
+      [
+        0,
+        0
+      ],
+      [
+        418750,
+        1
+      ],
+      [
+        42540486750,
+        0
+      ],
+      [
+        51504597375,
+        1
+      ]
+    ],
+    "D7": [
+      [
+        0,
+        0
+      ],
+      [
+        423625,
+        1
+      ],
+      [
+        50704794375,
+        0
+      ],
+      [
+        51071395625,
+        1
+      ],
+      [
+        51854365437,
+        0
+      ],
+      [
+        52204266500,
+        1
+      ]
+    ]
+  },
+  "virtual_stop_to_run_off_ms": 0.535375,
+  "virtual_loss_to_fault_on_ms": 660.643687,
+  "scope": "Computed only from the exact native Wokwi VCD, digital simulations; no physical timing or certified safety performance claim."
+}

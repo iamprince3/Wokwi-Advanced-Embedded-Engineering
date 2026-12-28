@@ -1,0 +1,12 @@
+﻿case,operator_action,expected_target,required_evidence,observed,status
+N-X01,Start; MOVE 1 1,UNHOMED; MOVE_REJECTED; EN inactive,Serial+diagram,,NOT_RUN
+N-X02,HOME; XMIN right; REL_X left; LATCH_X right,X homed and SEEK_Y,Serial and virtual switch,,NOT_RUN
+N-X03,XMIN release; YMIN right; REL_Y left; LATCH_Y right,HOME_DONE X0 Y0; release both switches,Serial+both motors,,NOT_RUN
+N-X04,MOVE 12.4 8.8; await completion,HOMED; x_steps=310 y_steps=220; virtual motor relative motion,Serial+VCD,,NOT_RUN
+N-X05,MOVE 0 0,Command zero; reverse display relative changes,Serial,,NOT_RUN
+N-X06,MOVE 41 0 / MOVE nan 1,"Rejected, no movement",Serial,,NOT_RUN
+N-X07,MOVE 20 20; XMAX right while moving,"FAULT X_LIMIT, ENABLE inactive, position invalid",Serial+fault LED+analyzer,,NOT_RUN
+N-X08,Release limits; RESET,UNHOMED requiring rehome,Serial,,NOT_RUN
+N-X09,E-STOP held; RESET,FAULT; reset rejected until released,Serial,,NOT_RUN
+N-X10,HOME with no MIN assertion,"Bounded home timeout, disabled drivers",Serial,,NOT_RUN
+N-X11,Stop simulation,"Actual VCD if supported, no waveform claim otherwise",VCD,,NOT_RUN

@@ -1,0 +1,13 @@
+RTOS_READY sample=100ms key=20ms queue=8 deadline=100ms
+{"type":"rtos","ms":1528,"samples":11,"presses":0,"raw":2050,"alarm":false,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+{"type":"rtos","ms":2528,"samples":21,"presses":0,"raw":2050,"alarm":false,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+{"type":"rtos","ms":5528,"samples":51,"presses":0,"raw":2050,"alarm":false,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+ALARM=ON raw=3603 ms=6128
+{"type":"rtos","ms":6528,"samples":61,"presses":0,"raw":3603,"alarm":true,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+KEY press_count=1 marker=1
+{"type":"rtos","ms":12528,"samples":121,"presses":1,"raw":2722,"alarm":true,"marker":true,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+{"type":"rtos","ms":30528,"samples":301,"presses":1,"raw":2722,"alarm":true,"marker":true,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+ALARM=OFF raw=1601 ms=30828
+KEY press_count=2 marker=0
+{"type":"rtos","ms":31528,"samples":311,"presses":2,"raw":1601,"alarm":false,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}
+{"type":"rtos","ms":41528,"samples":411,"presses":2,"raw":1601,"alarm":false,"marker":false,"stale":false,"queue":0,"sensor_drops":0,"key_drops":0,"seq_gaps":0,"deadline_misses":0,"max_age_ms":0}

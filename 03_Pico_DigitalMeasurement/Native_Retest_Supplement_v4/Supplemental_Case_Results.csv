@@ -1,0 +1,2 @@
+case,prior_status,supplement_status,observed
+N-D08,PARTIAL,PASS,POT_MODE; native virtual knob ADC512→256→768; loopback 1kHz duty50.00→25.00→75.00 in complete gates.

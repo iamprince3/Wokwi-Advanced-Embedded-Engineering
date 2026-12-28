@@ -1,0 +1,28 @@
+NATIVE WOKWI RUN EVIDENCE (two actual separate runs, 28 Dec 2026)
+Source and diagram editor clipboard readback exactly equal original: 6741/6643 characters, both runs. Native AVR compile succeeded twice.
+Initial run: boot STOP PWM=0. SP1200 START. At no load:
+MOTOR state=RUN sp_rpm=1200 tach_measured_rpm=1198.1 plant_model_rpm=1210.4 pwm=103 load_pct=0
+MOTOR state=RUN sp_rpm=1200 tach_measured_rpm=1200.2 plant_model_rpm=1211.7 pwm=103 load_pct=0
+MOTOR state=RUN sp_rpm=1200 tach_measured_rpm=1203.2 plant_model_rpm=1211.5 pwm=102 load_pct=0
+After LOAD50 transient sensed1134.0 then1123.3 and subsequent settling:
+MOTOR state=RUN sp_rpm=1200 tach_measured_rpm=1199.8 plant_model_rpm=1204.3 pwm=124 load_pct=50
+MOTOR state=RUN sp_rpm=1200 tach_measured_rpm=1201.1 plant_model_rpm=1203.8 pwm=124 load_pct=50
+SP2400 LOAD100 (infeasible setpoint):
+MOTOR state=RUN sp_rpm=2400 tach_measured_rpm=1937.3 plant_model_rpm=1950.5 pwm=255 load_pct=100
+MOTOR state=RUN sp_rpm=2400 tach_measured_rpm=1941.9 plant_model_rpm=1950.0 pwm=255 load_pct=100
+The first run cloud executor reset during tach loss interaction, losing the tab/VCD; no first-run fault claimed. Retest exact unchanged project; actual STOP pressed:
+MOTOR state=STOP sp_rpm=1201 tach_measured_rpm=626.7 plant_model_rpm=449.4 pwm=0 load_pct=0
+SP1000 LOAD0 START:
+MOTOR state=RUN sp_rpm=1000 tach_measured_rpm=1001.4 plant_model_rpm=1002.6 pwm=85 load_pct=0
+MOTOR state=RUN sp_rpm=1000 tach_measured_rpm=998.5 plant_model_rpm=1000.8 pwm=85 load_pct=0
+Physical virtual LOSS switch right (active-low), actual:
+FAULT TACH_TIMEOUT
+MOTOR state=FAULT sp_rpm=1000 tach_measured_rpm=0.0 plant_model_rpm=162.3 pwm=0 load_pct=0
+Virtual red fault LED visibly lit. RESET while loss active, then release switch + RESET:
+RESET_REJECTED switch active
+RESET_OK STOPPED
+MOTOR state=STOP sp_rpm=1000 tach_measured_rpm=0.0 plant_model_rpm=0.0 pwm=0 load_pct=0
+Invalid SP -1:
+CMD START|STOP|RESET|SP 0..2400|LOAD 0..100|POT|STATUS
+MOTOR state=STOP sp_rpm=1000 tach_measured_rpm=0.0 plant_model_rpm=0.0 pwm=0 load_pct=0
+Stopped Wokwi and captured actual downloaded VCD. Screenshot genuine browser preview visible but no downloadable image (unavailable); no video. Source editor physical START button overlap did not verify; serial START was successful. Scope is virtual first-order plant, not real motor physics/industrial certification.

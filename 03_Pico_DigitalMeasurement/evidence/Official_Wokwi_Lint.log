@@ -1,0 +1,5 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+ℹ [unsupported-part] Part "clock" uses undocumented type "wokwi-clock-generator". This part may change or be removed in future versions. (clock)
+
+Found 1 info
+EXIT:0

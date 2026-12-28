@@ -1,0 +1,11 @@
+case,operator_action,expected_target,required_evidence,observed,status
+N-M01,Start simulator,"STOP, PWM zero; serial ready",Native UI screenshot+serial,"Actual native boot STOP, PWM 0, ready.",PASS
+N-M02,SP 1200; LOAD 0; START; wait stable,Measured tach RPM within 7% of target for 3 reports; PWM >0,Serial log and analyzer D0/D1,"First run sensed 1195–1203.2 RPM, duty 102–103 across multiple gates. Separate retest VCD verified tach electrical loopback with default 1201 RPM.",PASS
+N-M03,LOAD 50; wait stable,Measured RPM returns within 7%; PWM greater than baseline,Serial before/after load,"First run load=50, sensed1199.8/1201.1 RPM, PWM124 > 103.",PASS
+N-M04,SP 2400; LOAD 100,"Virtual achievable limit <2400 RPM, PWM near full 245–255; no fake tracking",Serial saturation and model,"First run SP2400/load100, model1950 actual virtual achievable ceiling, PWM255; measured1937–1942.",PASS
+N-M05,Press STOP,"PWM zero, STOP state",Serial+LED,"Second run STOP pushbutton -> STOP PWM0, VCD D5 low to D3 run off ~0.536ms virtual.",PASS
+N-M06,SP 1000; LOAD 0; START,Fresh RUN with measured feedback,Serial+LED,"Second run SP1000 LOAD0 serial START, sensed1001.4/998.5, PWM85.",PASS
+N-M07,Switch tach loss right while stable,FAULT TACH_TIMEOUT and PWM zero,Serial+fault LED,"Second run switch right -> FAULT TACH_TIMEOUT, PWM0 and red LED visibly lit; VCD loss to fault ~660.643ms virtual.",PASS
+N-M08,"RESET while loss active, then left+RESET","First reject, then STOP reset; does not run",Serial,"RESET_REJECTED while loss active; release + RESET_OK STOPPED, PWM0.",PASS
+N-M09,SP -1 or SP 2401,Reject invalid range; previous retained,Serial,"SP -1 rejected with range help, prior 1000 retained.",PASS
+N-M10,Stop simulation with analyzer,"Actual VCD export if available, no inferred waveform",Original VCD,Second run native stop exported original VCD 143071 bytes; not first-run load/saturation.,PASS
