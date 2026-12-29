@@ -1,0 +1,6 @@
+# Redundant virtual packet-sensor fusion
+ESP32 | deterministic virtual frame protocol, CRC and timeout, median estimator
+
+Frame = source ID, uint8 sequence, int16 centi-unit measurement, CRC-16/CCITT-FALSE-style calculation (poly0x1021, init0xffff, CRC over explicit four payload bytes). Receiver rejects invalid IDs/ranges, CRC mismatch and within-window stale or duplicate sequence. Timeout 500 virtual ms; restart sequence accepted after timeout. Three fresh estimates use median; if spread >2 units report degraded. Two fresh agreeing estimates use mean and indicate degraded; two disagreeing sources invalidate (used=0). Single fresh source degraded; zero-source invalid; last scalar may persist but valid-output count distinguishes it. No actual bus arbitration, wire signaling, CAN transceiver, real network, or authentication.
+
+D18/D19/D21 green/degraded/no-consensus LEDs; D25 corruption button; D26 drop-source button; D27 outlier; D34 signal knob. Native Wokwi actual results: nominal 45.03 units/3 sources; after CRC injection count16, sources2/degraded; after timeout source loss, 44.73/2 sources; outlier 45.63/3 sources/degraded; recovery 45.03/3 sources. Host 13/13 including wrap, stale, timeout, disagreement, outlier and range rejection.

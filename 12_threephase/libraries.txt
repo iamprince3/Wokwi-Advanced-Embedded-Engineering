@@ -1,0 +1,1 @@
+# No external libraries; Arduino core + standard C++ math only.

@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "author": "Prince Kumar",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mcu",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 250,
+      "left": 15,
+      "attrs": {
+        "color": "red",
+        "label": "North red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r0",
+      "top": 305,
+      "left": 15,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 250,
+      "left": 69,
+      "attrs": {
+        "color": "yellow",
+        "label": "North yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 305,
+      "left": 69,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 250,
+      "left": 123,
+      "attrs": {
+        "color": "green",
+        "label": "North green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 305,
+      "left": 123,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 250,
+      "left": 177,
+      "attrs": {
+        "color": "red",
+        "label": "East red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 305,
+      "left": 177,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": 250,
+      "left": 231,
+      "attrs": {
+        "color": "yellow",
+        "label": "East yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 305,
+      "left": 231,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": 250,
+      "left": 285,
+      "attrs": {
+        "color": "green",
+        "label": "East green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": 305,
+      "left": 285,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led6",
+      "top": 250,
+      "left": 339,
+      "attrs": {
+        "color": "blue",
+        "label": "Pedestrian"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r6",
+      "top": 305,
+      "left": 339,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "b0",
+      "top": 360,
+      "left": 135,
+      "attrs": {
+        "color": "blue",
+        "label": "Pedestrian",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mcu:22",
+      "r0:1",
+      "green",
+      []
+    ],
+    [
+      "r0:2",
+      "led0:A",
+      "green",
+      []
+    ],
+    [
+      "led0:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:23",
+      "r1:1",
+      "green",
+      []
+    ],
+    [
+      "r1:2",
+      "led1:A",
+      "green",
+      []
+    ],
+    [
+      "led1:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:24",
+      "r2:1",
+      "green",
+      []
+    ],
+    [
+      "r2:2",
+      "led2:A",
+      "green",
+      []
+    ],
+    [
+      "led2:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:25",
+      "r3:1",
+      "green",
+      []
+    ],
+    [
+      "r3:2",
+      "led3:A",
+      "green",
+      []
+    ],
+    [
+      "led3:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:26",
+      "r4:1",
+      "green",
+      []
+    ],
+    [
+      "r4:2",
+      "led4:A",
+      "green",
+      []
+    ],
+    [
+      "led4:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:27",
+      "r5:1",
+      "green",
+      []
+    ],
+    [
+      "r5:2",
+      "led5:A",
+      "green",
+      []
+    ],
+    [
+      "led5:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:28",
+      "r6:1",
+      "green",
+      []
+    ],
+    [
+      "r6:2",
+      "led6:A",
+      "green",
+      []
+    ],
+    [
+      "led6:C",
+      "mcu:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mcu:31",
+      "b0:1.l",
+      "blue",
+      []
+    ],
+    [
+      "b0:2.l",
+      "mcu:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  }
+}

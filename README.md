@@ -45,3 +45,19 @@ Native observed serial excerpts or transcribed observations are distinct from ho
 
 ## Dependencies and rights
 Firmware includes standard Arduino/STM32/ESP32 core components and, where declared, external Wokwi-installable libraries. Their sources and platform assets are not redistributed; each dependency is governed by its own terms. Original project materials are retained without an imposed open-source license. Publication and licensing remain subject to owner approval.
+
+
+## Additional educational Wokwi projects (11–20)
+
+These ten additional independent virtual embedded examples compiled and executed in Wokwi on 28 Dec 2026. Projects 11–15 recorded 181/181 shared native fixture assertions and five live virtual input scenarios. Projects 16–20 recorded five live virtual input scenarios, and 51/51 separate host-side model checks (not native fixture tests). No hardware run, physical deployment, exported screenshots, or measured physical performance is claimed. No Wokwi project was saved or published. Consult each project README for source and board setup.
+
+- [11_microgrid](11_microgrid/README.md)
+- [12_threephase](12_threephase/README.md)
+- [13_vibration](13_vibration/README.md)
+- [14_pump](14_pump/README.md)
+- [15_irrigation](15_irrigation/README.md)
+- [16_Conveyor_Tracking](16_Conveyor_Tracking/README.md)
+- [17_Thermal_MPC](17_Thermal_MPC/README.md)
+- [18_Traffic_Priority](18_Traffic_Priority/README.md)
+- [19_Redundant_Fusion](19_Redundant_Fusion/README.md)
+- [20_Adaptive_MPPT](20_Adaptive_MPPT/README.md)
