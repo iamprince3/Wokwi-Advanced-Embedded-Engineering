@@ -1,0 +1,2 @@
+Observed in actual unsaved Wokwi Arduino Mega browser simulator, 29 Dec 2026. Both potentiometers and pushbuttons were rendered from equivalent diagram JSON; sketch was concatenated (logic.hpp + sketch.ino, duplicate include removed; whitespace compacted). Native smoke only, no automated native fault/interaction or continuous capture.
+M1:0.000,M2:0.000,Run:1,Warn:0,Alarm:0

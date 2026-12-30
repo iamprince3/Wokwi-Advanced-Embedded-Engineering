@@ -61,3 +61,18 @@ These ten additional independent virtual embedded examples compiled and executed
 - [18_Traffic_Priority](18_Traffic_Priority/README.md)
 - [19_Redundant_Fusion](19_Redundant_Fusion/README.md)
 - [20_Adaptive_MPPT](20_Adaptive_MPPT/README.md)
+
+
+## Five additional virtual embedded projects (W21–25, 30 Dec 2026)
+
+Exact original firmware, diagram JSON, host test source and historical logs plus new native Arduino Mega Wokwi interaction evidence. Earlier project README files and smoke logs remain unmodified. Native runs combined the same local header and sketch (duplicate include and header guard removed for the editor); diagram JSON was compacted without changing connectivity. All measurements are virtual/synthetic and no physical hardware or safety certification is claimed. The 36,320 host assertions (1,031 + 32,800 + 816 + 1,029 + 644) are independent host checks, not native Wokwi assertions. These five unsaved Wokwi editor runs were not published on Wokwi itself. This source addition leaves the repository licensing decision unchanged; no new license imposed. Existing 01–20 evidence manifests remain historical.
+
+| Actual native Wokwi screenshot | Scoped observations |
+| --- | --- |
+| [![W21 actual virtual run](21_LoopSignalDiagnostics/evidence/Native_Interaction_20261230.jpg)](21_LoopSignalDiagnostics/evidence/Native_Interaction_20261230.jpg) | **[W21 Loop current diagnostics](21_LoopSignalDiagnostics/README.md)** — Virtual 11.965 mA → open 0 mA → restored 11.965 mA; fault latch retained until manual reset. [28 observed serial rows](21_LoopSignalDiagnostics/evidence/Native_Observed_Serial_20261230.txt) |
+| [![W22 actual virtual run](22_PrecisionBatch/evidence/Native_Interaction_20261230.jpg)](22_PrecisionBatch/evidence/Native_Interaction_20261230.jpg) | **[W22 Precision batch / dribble control](22_PrecisionBatch/README.md)** — Virtual 600 g target; coarse/dribble and final 599.692 g (0.308 g remaining); new-batch reset and fault action not exercised this run. [36 observed serial rows](22_PrecisionBatch/evidence/Native_Observed_Serial_20261230.txt) |
+| [![W23 actual virtual run](23_HeartbeatSupervisor/evidence/Native_Interaction_20261230.jpg)](23_HeartbeatSupervisor/evidence/Native_Interaction_20261230.jpg) | **[W23 Heartbeat lease supervisor](23_HeartbeatSupervisor/README.md)** — Lease lowered to 700 ms; warning and link-loss timeout observed, recovery followed by manual reset. Virtual timing only. [35 observed serial rows](23_HeartbeatSupervisor/evidence/Native_Observed_Serial_20261230.txt) |
+| [![W24 actual virtual run](24_FluidQualityCUSUM/evidence/Native_Interaction_20261230.jpg)](24_FluidQualityCUSUM/evidence/Native_Interaction_20261230.jpg) | **[W24 Fluid contamination CUSUM](24_FluidQualityCUSUM/README.md)** — CUSUM 0 → 1000; return to clean stimulus and manual reset returns 0. Sensor-loss button not separately tested in this run. [26 observed serial rows](24_FluidQualityCUSUM/evidence/Native_Observed_Serial_20261230.txt) |
+| [![W25 actual virtual run](25_PriorityTelemetry/evidence/Native_Interaction_20261230.jpg)](25_PriorityTelemetry/evidence/Native_Interaction_20261230.jpg) | **[W25 Priority telemetry overload](25_PriorityTelemetry/README.md)** — Queue overload 0 → 8, 141 drops; drain to 0 then reset drops to 0. Real communications not tested. [29 observed serial rows](25_PriorityTelemetry/evidence/Native_Observed_Serial_20261230.txt) |
+
+Authentic representative screenshots, not continuous screen recording. Host fixture sources in [W21_W25_Host_Fixture](W21_W25_Host_Fixture/host_mock/); original source and evidence checksums in [W21_W25_SHA256SUMS.txt](W21_W25_SHA256SUMS.txt).

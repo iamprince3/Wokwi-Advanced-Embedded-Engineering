@@ -1,0 +1,27 @@
+Observed virtual Wokwi Serial Monitor rows, 30 Dec 2026. Extracted from actual captured browser accessibility output; UI metadata omitted. No synthetic rows.
+M1:19.550,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.550,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.550,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.550,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.550,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:35.582,M2:60.336,Run:1,Warn:1,Alarm:0
+M1:78.694,M2:362.018,Run:0,Warn:1,Alarm:1
+M1:92.821,M2:663.699,Run:0,Warn:1,Alarm:1
+M1:97.451,M2:965.380,Run:0,Warn:1,Alarm:1
+M1:98.967,M2:1000.000,Run:0,Warn:1,Alarm:1
+M1:99.464,M2:1000.000,Run:0,Warn:1,Alarm:1
+M1:99.627,M2:1000.000,Run:0,Warn:1,Alarm:1
+M1:99.681,M2:1000.000,Run:0,Warn:1,Alarm:1
+M1:99.698,M2:1000.000,Run:0,Warn:1,Alarm:1
+M1:83.673,M2:980.180,Run:0,Warn:1,Alarm:1
+M1:40.562,M2:881.079,Run:0,Warn:1,Alarm:1
+M1:26.435,M2:781.979,Run:0,Warn:1,Alarm:1
+M1:21.806,M2:682.878,Run:0,Warn:1,Alarm:1
+M1:20.290,M2:583.777,Run:0,Warn:1,Alarm:1
+M1:19.793,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.630,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.576,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.559,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.553,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.551,M2:0.000,Run:1,Warn:0,Alarm:0
+M1:19.551,M2:0.000,Run:1,Warn:0,Alarm:0
